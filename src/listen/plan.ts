@@ -191,7 +191,11 @@ export function* listenItems(
 }
 export type ListenSegment =
   | { kind: 'speech'; token: SpeechToken; start: number; end: number }
-  | { kind: 'chord'; start: number; end: number };
+  | { kind: 'chord'; notes: number[]; start: number; end: number };
+export interface TimedPlan {
+  frames: number;
+  cues: { start: number; end: number; segments: ListenSegment[] }[];
+}
 export interface ListenCue extends ListenItem {
   start: number;
   end: number;
@@ -239,6 +243,7 @@ export function buildListenPlan(
     const chord = () => {
       segments.push({
         kind: 'chord',
+        notes: item.notes,
         start: cursor,
         end: cursor + chordFrames,
       });
@@ -263,10 +268,10 @@ export function buildListenPlan(
   }
   return { settings: structuredClone(settings), frames, cues };
 }
-export function cueAt(
-  plan: ListenPlan,
+export function cueAt<T extends { start: number; end: number }>(
+  plan: { cues: T[] },
   seconds: number,
-): ListenCue | undefined {
+): T | undefined {
   const frame = Math.round(seconds * LISTEN_RATE);
   // Native media time is authoritative, including seeks and looping.
   return plan.cues.find((cue) => cue.start <= frame && frame < cue.end);

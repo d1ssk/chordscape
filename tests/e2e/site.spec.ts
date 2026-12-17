@@ -28,6 +28,7 @@ test('every page shares its brand, logo and width, with a separate page title', 
     ['library', 'コード辞典'],
     ['circle', '五度圏'],
     ['space', '和声空間'],
+    ['ear', '音感'],
     ['settings', '設定'],
     ['listen', '聞き流し'],
   ]) {

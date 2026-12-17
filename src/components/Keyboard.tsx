@@ -2,13 +2,16 @@ import type { Messages } from '../i18n/messages';
 export function Keyboard({
   notes,
   melody = [],
+  description,
   t,
 }: {
   notes: number[];
   melody?: number[];
+  description?: string;
   t: Messages;
 }) {
-  const last = Math.max(84, ...notes, ...melody);
+  const high = Math.max(84, ...notes, ...melody);
+  const last = [1, 3, 6, 8, 10].includes(high % 12) ? high + 1 : high;
   const first = Math.min(36, Math.floor(Math.min(...notes) / 12) * 12);
   const keys = Array.from({ length: last - first + 1 }, (_, i) => i + first);
   const whites = keys.filter((n) => ![1, 3, 6, 8, 10].includes(n % 12)).length;
@@ -17,7 +20,10 @@ export function Keyboard({
     <div
       className="keyboard"
       role="img"
-      aria-label={`${t.keyboard}: ${t.chordPart} ${notes.join(', ')}; ${t.melodyPart} ${melody.join(', ')}`}
+      aria-label={
+        description ??
+        `${t.keyboard}: ${t.chordPart} ${notes.join(', ')}; ${t.melodyPart} ${melody.join(', ')}`
+      }
     >
       {keys.map((midi) => {
         const black = [1, 3, 6, 8, 10].includes(midi % 12);

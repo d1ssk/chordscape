@@ -19,8 +19,9 @@ No endorsement by the voice provider is implied. The voice model is not distribu
 
 Input phrases are defined in `src/listen/speech.ts`. Each chord name is synthesized
 in one request, rather than joining isolated root/accidental/quality words.
-Key announcements are also complete phrases; degrees and inversions are separate
-phrases. All use the same female 1 voice selected in the audition.
+Key announcements are also complete phrases. Separate clips cover degrees,
+inversions, interval names and directions, movable-do syllables, register cues
+and standalone chord qualities. All use the same female 1 voice.
 
 Settings: speedScale 1.0, default prosody, mono 24,000 Hz synthesis. The same
 linear gain normalization as the audition targets active-sample RMS 0.13 with a
@@ -33,8 +34,7 @@ localhost:50131 and run `node scripts/generate-listen-speech.mjs` with Python 3
 and ffmpeg available. `NEMO_URL` overrides the local engine URL. No API or voice
 engine is used by the browser at runtime.
 
-Exported listening sets separately contain Salamander Grand Piano samples,
+Exported listening sets using Piano contain Salamander Grand Piano samples,
 Copyright Alexander Holm, CC BY 3.0. See
 [the piano attribution](../../samples/salamander/ATTRIBUTION.md).
-Both sources are credited in the exported WAV's RIFF INFO metadata, with their
-respective terms clearly separated.
+WAV files credit the voice and, when used, the piano in RIFF INFO metadata.

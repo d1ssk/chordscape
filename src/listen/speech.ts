@@ -4,6 +4,10 @@ import {
   type Key,
   analyze,
   LETTERS,
+  QUALITIES,
+  TRAINING_ROOTS,
+  parsePitch,
+  type Quality,
   diatonic,
 } from '../music/harmony';
 export const SPEECH_QUALITIES = [
@@ -54,6 +58,22 @@ const words = {
   '9': 'ナインス',
   maj9: 'メジャーナインス',
   m9: 'マイナーナインス',
+  'm(maj7)': 'マイナーメジャーセブンス',
+  '7sus4': 'セブンス、サスフォー',
+  '7♭5': 'セブンス、フラットファイブ',
+  '7♯5': 'セブンス、シャープファイブ',
+  'maj7♯5': 'メジャーセブンス、シャープファイブ',
+  '6/9': 'シックスナイン',
+  'm(add9)': 'マイナーアドナイン',
+  '7♭9': 'セブンス、フラットナイン',
+  '7♯9': 'セブンス、シャープナイン',
+  'maj7(♯11)': 'メジャーセブンス、シャープイレブン',
+  '11': 'イレブンス',
+  m11: 'マイナーイレブンス',
+  '13': 'サーティーンス',
+  m13: 'マイナーサーティーンス',
+  maj13: 'メジャーサーティーンス',
+  '7(♭9,♯5)': 'セブンス、フラットナイン、シャープファイブ',
   degree1: '一度',
   degree2: '二度',
   degree3: '三度',
@@ -66,6 +86,8 @@ const words = {
   inversion2: '第二転回形',
   inversion3: '第三転回形',
   inversion4: '第四転回形',
+  inversion5: '第五転回形',
+  inversion6: '第六転回形',
   key: 'の調です',
   reference: '主和音を確認します',
 } as const;
@@ -79,13 +101,13 @@ const pitchText = (pitch: Pitch) =>
   (pitch.accidental < 0 ? words.flat : words.sharp).repeat(
     Math.abs(pitch.accidental),
   );
-const chordToken = (chord: Harmony) =>
-  `chord-${pitchId(chord.root)}-${chord.quality}`;
+export const qualityToken = (quality: Quality) => quality.replace('/', '-');
+export const chordToken = (chord: Harmony) =>
+  `chord-${pitchId(chord.root)}-${qualityToken(chord.quality)}`;
 const degreeToken = (degree: number, alteration: number) =>
   `degree-${degree}-${alteration}`;
 const keyToken = (key: Key) => `key-${pitchId(key.tonic)}-${key.mode}`;
-export const speechFile = (token: SpeechToken) =>
-  `${encodeURIComponent(token)}.mp3`;
+export const speechFile = (token: SpeechToken) => `${encodeURI(token)}.mp3`;
 export function keyTokens(key: Key): SpeechToken[] {
   return [keyToken(key)];
 }
@@ -106,9 +128,7 @@ export function chordTokens(
 function createPhrases(): Record<SpeechToken, string> {
   const phrases: Record<SpeechToken, string> = {};
   const addChord = (chord: Harmony) => {
-    phrases[chordToken(chord)] =
-      pitchText(chord.root) +
-      words[chord.quality as (typeof SPEECH_QUALITIES)[number]];
+    phrases[chordToken(chord)] = pitchText(chord.root) + words[chord.quality];
   };
   // Cover every accepted fixed root/key, including unusual spellings restored
   // from storage. Diatonic roots may require a third accidental in extreme keys.
@@ -131,8 +151,54 @@ function createPhrases(): Record<SpeechToken, string> {
         (alteration < 0 ? words.flat : words.sharp).repeat(
           Math.abs(alteration),
         ) + words[`degree${degree}` as keyof typeof words];
-  for (let i = 0; i <= 4; i++)
+  for (let i = 0; i <= 6; i++)
     phrases[`inversion${i}`] = words[`inversion${i}` as keyof typeof words];
+  const intervals = [
+    'カンゼンイチド',
+    'タンニド',
+    'チョウニド',
+    'タンサンド',
+    'チョウサンド',
+    'カンゼンヨンド',
+    'ゾウヨンド、ゲンゴド',
+    'カンゼンゴド',
+    'タンロクド',
+    'チョウロクド',
+    'タンナナド',
+    'チョウナナド',
+    'カンゼンハチド',
+  ];
+  intervals.forEach((word, n) => {
+    phrases[`interval-${n}`] = word;
+  });
+  const solfege = [
+    'ド',
+    'レフラット',
+    'レ',
+    'ミフラット',
+    'ミ',
+    'ファ',
+    'ファシャープ',
+    'ソ',
+    'ラフラット',
+    'ラ',
+    'シフラット',
+    'シ',
+  ];
+  solfege.forEach((word, n) => {
+    phrases[`solfege-${n}`] = word;
+  });
+  phrases.ascending = 'ジョウコウ';
+  phrases.descending = 'カコウ';
+  phrases.harmonic = '同時';
+  for (const quality of Object.keys(QUALITIES) as Quality[]) {
+    phrases['quality-' + qualityToken(quality)] = words[quality];
+    for (const name of TRAINING_ROOTS)
+      addChord({ root: parsePitch(name), quality });
+  }
+  phrases['ear-lower'] = '主音より下の';
+  phrases['ear-upper'] = '主音より上の';
+  phrases['ear-same'] = '主音と同じ高さの';
   return phrases;
 }
 export const speechPhrases = createPhrases();

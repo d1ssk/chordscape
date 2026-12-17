@@ -10,6 +10,11 @@ import {
   pianoFile,
   type Instrument,
 } from './instruments';
+export interface AudioStep {
+  notes: number[];
+  duration: number;
+  gap?: number;
+}
 export interface SoundState {
   instrument: Instrument;
   loading: boolean;
@@ -52,7 +57,7 @@ export class AudioEngine {
     const port = {
       now: () => Tone.immediate(),
       schedule: (event: ChordEvent, time: number, duration: number) =>
-        this.schedule(event, time, duration),
+        this.schedule(event.notes, time, duration),
       scheduleMelody: (note: MelodyNote, time: number, duration: number) =>
         this.scheduleMelody(note, time, duration),
       cancel: () => this.cancel(),
@@ -166,9 +171,9 @@ export class AudioEngine {
       this.sound({ instrument: this.instrument, loading: false, failed: true });
     }
   }
-  private schedule(event: ChordEvent, time: number, duration: number) {
+  private schedule(notes: number[], time: number, duration: number) {
     if (!this.chordBus || this.disposed) return;
-    for (const note of event.notes)
+    for (const note of notes)
       this.voices.push(
         createNoteVoice(
           Tone.getContext(),
@@ -277,11 +282,22 @@ export class AudioEngine {
     this.volume = value;
     if (this.master) this.master.gain.rampTo(value, 0.02);
   }
+  // Short previews share the instrument and cancellation path, without
+  // publishing the notes to the progression transport or its observers.
+  auditionSequence(steps: AudioStep[]) {
+    this.stop();
+    if (!this.unlocked) return;
+    let time = Tone.immediate() + 0.03;
+    for (const { notes, duration, gap = 0.05 } of steps) {
+      this.schedule(notes, time, duration);
+      time += duration + gap;
+    }
+  }
   audition(event: ChordEvent) {
     this.stop();
     if (!this.master || Tone.getContext().state !== 'running') return;
     const start = Tone.immediate() + 0.03;
-    this.schedule(event, start, 1);
+    this.schedule(event.notes, start, 1);
     this.auditioning = { event, start, end: start + 1 };
     this.tick();
   }

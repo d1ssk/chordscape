@@ -48,6 +48,7 @@ const ja = {
   spaceCurrent: '現在のコード',
   spaceStepsAgo: '手前のコード',
 
+  earScene: '音感',
   spaceScene: '和声空間',
   spaceTitle: 'Harmonic Space',
   spaceKey: '{key} major の和声空間',
@@ -304,7 +305,7 @@ const ja = {
   fifth: '第5転回',
   sixth: '第6転回',
   listenQualityLimit:
-    '名前の読み上げは音声を収録済みの17種類に対応しています。',
+    'コード辞典の聞き流しでは17種類を選べます。音感の聞き流しは全33種類に対応しています。',
   enable: '音声を開始',
   ready: '音声オン',
   error: '音声を開始できませんでした。もう一度お試しください。',
@@ -503,6 +504,7 @@ const en: Record<keyof typeof ja, string> = {
   spaceCurrent: 'Current chord',
   spaceStepsAgo: 'steps ago',
 
+  earScene: 'Ear Training',
   spaceScene: 'Explore',
   spaceTitle: 'Harmonic Space',
   spaceKey: '{key} major harmonic space',
@@ -761,7 +763,7 @@ const en: Record<keyof typeof ja, string> = {
   fifth: '5th inversion',
   sixth: '6th inversion',
   listenQualityLimit:
-    'Spoken names are available for the 17 qualities with bundled recordings.',
+    'Library listening offers 17 qualities. Ear Training listening covers all 33.',
   enable: 'Enable audio',
   ready: 'Audio on',
   error: 'Could not start audio. Please try again.',

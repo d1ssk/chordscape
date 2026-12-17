@@ -322,6 +322,20 @@ export const MINOR_KEYS = [
   'D♯',
   'A♯',
 ];
+export const TRAINING_ROOTS = [
+  'C',
+  'D♭',
+  'D',
+  'E♭',
+  'E',
+  'F',
+  'F♯',
+  'G',
+  'A♭',
+  'A',
+  'B♭',
+  'B',
+];
 export const ROOTS = [
   'C',
   'C♯',
@@ -662,6 +676,9 @@ export function midiName(
       ? addedBass
       : tones(chord).find((p) => pc(p) === mod(midi));
   if (!pitch) throw new Error('Non-chord tone');
+  return pitchWithOctave(pitch, midi);
+}
+export function pitchWithOctave(pitch: Pitch, midi: number) {
   const octave =
     Math.floor(
       (midi - pitch.accidental - NATURALS[LETTERS.indexOf(pitch.letter)]) / 12,

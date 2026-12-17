@@ -1,3 +1,4 @@
+import { EarTraining } from '../ear/EarTraining';
 import { HarmonicSpace } from '../components/HarmonicSpace';
 import { Listen } from '../components/Listen';
 import { Melody, PianoRoll } from '../components/Melody';
@@ -74,7 +75,7 @@ export function App() {
   const t = messages[s.locale];
   const { engine, ready, level, playback, sound, observer } = useAudio();
   const { scene, navigate } = useScene();
-  const sceneTitle = {
+  const titles = {
     play: t.playScene,
     library: t.library,
     generate: t.generateScene,
@@ -82,7 +83,9 @@ export function App() {
     listen: t.listenScene,
     space: t.spaceScene,
     settings: t.settings,
-  }[scene];
+    ear: t.earScene,
+  };
+  const sceneTitle = titles[scene];
   const [listenInitial, setListenInitial] = useState<Harmony | null>(null);
   const [error, setError] = useState<keyof typeof t | null>(null);
   const [storage, setStorage] = useState<'saved' | 'saving' | 'storageError'>(
@@ -136,10 +139,14 @@ export function App() {
       audioRequest.current++;
     };
     let lastHash = window.location.hash;
-    const spaceBoundary = () => {
+    const independentBoundary = () => {
       const nextHash = window.location.hash;
-      if (lastHash === '#space' || nextHash === '#space') {
-        // End the old transport before accepting independent space auditions.
+      if (
+        [lastHash, nextHash].some(
+          (hash) => hash === '#space' || hash === '#ear',
+        )
+      ) {
+        // End the old transport before accepting independent auditions.
         engine.current?.stop();
         autoRun.current?.stop();
         autoRun.current = null;
@@ -154,12 +161,12 @@ export function App() {
       if (document.hidden) cancelPending();
     };
     window.addEventListener('hashchange', cancelPending);
-    window.addEventListener('hashchange', spaceBoundary);
+    window.addEventListener('hashchange', independentBoundary);
     document.addEventListener('visibilitychange', hidden);
     return () => {
       cancelPending();
       window.removeEventListener('hashchange', cancelPending);
-      window.removeEventListener('hashchange', spaceBoundary);
+      window.removeEventListener('hashchange', independentBoundary);
       document.removeEventListener('visibilitychange', hidden);
     };
   }, [engine]);
@@ -673,7 +680,7 @@ export function App() {
           </div>
         </div>
       </header>
-      {scene !== 'listen' && scene !== 'space' && (
+      {scene !== 'listen' && scene !== 'space' && scene !== 'ear' && (
         <section className="transport" aria-label={t.playScene}>
           <button className="primary" onClick={() => void enable()}>
             {ready ? t.ready : t.enable}
@@ -1241,6 +1248,17 @@ export function App() {
           </section>
         </div>
       )}
+      {scene === 'ear' && (
+        <EarTraining
+          instrument={s.instrument}
+          locale={s.locale}
+          loading={sound.loading}
+          onStop={stop}
+          onPlay={(steps) =>
+            runAudio(() => engine.current!.auditionSequence(steps))
+          }
+        />
+      )}
       {scene === 'listen' && (
         <Listen
           initial={listenInitial}
@@ -1364,29 +1382,21 @@ export function App() {
         </div>
       )}
       <nav className="scene-nav" aria-label={t.navigation}>
-        {(['play', 'generate', 'circle', 'library', 'space'] as const).map(
-          (item) => (
-            <button
-              key={item}
-              aria-current={
-                scene === item || (scene === 'listen' && item === 'library')
-                  ? 'page'
-                  : undefined
-              }
-              onClick={() => navigate(item)}
-            >
-              {item === 'play'
-                ? t.playScene
-                : item === 'library'
-                  ? t.library
-                  : item === 'generate'
-                    ? t.generateScene
-                    : item === 'circle'
-                      ? t.circleScene
-                      : t.spaceScene}
-            </button>
-          ),
-        )}
+        {(
+          ['play', 'generate', 'circle', 'library', 'space', 'ear'] as const
+        ).map((item) => (
+          <button
+            key={item}
+            aria-current={
+              scene === item || (scene === 'listen' && item === 'library')
+                ? 'page'
+                : undefined
+            }
+            onClick={() => navigate(item)}
+          >
+            {titles[item]}
+          </button>
+        ))}
       </nav>
     </main>
   );

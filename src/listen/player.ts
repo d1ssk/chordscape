@@ -1,4 +1,4 @@
-import { LISTEN_RATE, type ListenPlan } from './plan';
+import { LISTEN_RATE, type TimedPlan } from './plan';
 export type ListenStatus = 'empty' | 'ready' | 'playing' | 'paused' | 'ended';
 export interface ListenPlayback {
   status: ListenStatus;
@@ -6,7 +6,7 @@ export interface ListenPlayback {
 }
 export class ListenPlayer {
   private url: string | null = null;
-  private plan: ListenPlan | null = null;
+  private plan: TimedPlan | null = null;
   private disposed = false;
   private handlers: MediaSessionAction[] = [];
   private stopped = true;
@@ -61,7 +61,7 @@ export class ListenPlayer {
       }
     }
   };
-  load(blob: Blob, plan: ListenPlan, title: string) {
+  load(blob: Blob, plan: TimedPlan, title: string) {
     this.clear();
     this.url = URL.createObjectURL(blob);
     this.plan = plan;
@@ -141,13 +141,10 @@ export class ListenPlayer {
   }
   step(direction: -1 | 1) {
     if (!this.plan) return;
-    const frame = this.audio.currentTime * LISTEN_RATE;
-    const next =
-      direction === 1
-        ? this.plan.cues.find((c) => c.start > frame + LISTEN_RATE * 0.2)
-        : [...this.plan.cues]
-            .reverse()
-            .find((c) => c.start < frame - LISTEN_RATE * 0.5);
+    const frame = Math.round(this.audio.currentTime * LISTEN_RATE);
+    const cues = this.plan.cues;
+    const index = cues.findIndex((cue) => frame < cue.end);
+    const next = cues[(index === -1 ? cues.length : index) + direction];
     this.seek(
       next
         ? next.start / LISTEN_RATE

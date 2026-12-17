@@ -1,6 +1,13 @@
 import { useEffect, useState } from 'react';
 export type Scene =
-  'play' | 'library' | 'settings' | 'generate' | 'circle' | 'listen' | 'space';
+  | 'play'
+  | 'library'
+  | 'settings'
+  | 'generate'
+  | 'circle'
+  | 'listen'
+  | 'space'
+  | 'ear';
 function readScene(): Scene {
   const raw = window.location.hash.slice(1);
   const hash = raw === 'melody' ? 'generate' : raw;
@@ -9,6 +16,7 @@ function readScene(): Scene {
     hash === 'generate' ||
     hash === 'circle' ||
     hash === 'listen' ||
+    hash === 'ear' ||
     hash === 'space'
     ? hash
     : 'play';

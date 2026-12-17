@@ -22,10 +22,12 @@ import {
   defaultListen,
   LISTEN_RATE,
   type ListenMode,
+  type ListenPlan,
   type ListenSettings,
 } from '../listen/plan';
-import { renderListen, type RenderedListen } from '../listen/render';
-import { ListenPlayer, type ListenPlayback } from '../listen/player';
+import { renderListen } from '../listen/render';
+import { ListenControls } from './ListenControls';
+import { useListeningSet } from '../listen/useListeningSet';
 import { LISTEN_STORAGE, loadListen } from '../listen/storage';
 import { Keyboard } from './Keyboard';
 const modeLabels = {
@@ -34,10 +36,6 @@ const modeLabels = {
   random: 'listenRandom',
   ambient: 'listenAmbient',
 } as const;
-const time = (seconds: number) =>
-  `${Math.floor(seconds / 60)}:${Math.floor(seconds % 60)
-    .toString()
-    .padStart(2, '0')}`;
 export function Listen({
   initial,
   context,
@@ -55,33 +53,22 @@ export function Listen({
     const saved = loadListen(defaultListen(initial?.root, context));
     return initial ? { ...saved, root: initial.root, key: context } : saved;
   });
-  const [result, setResult] = useState<RenderedListen | null>(null);
-  const [busy, setBusy] = useState(false);
-  const [progress, setProgress] = useState(0);
-  const [error, setError] = useState(false);
   const [storageError, setStorageError] = useState(false);
   const [loop, setLoop] = useState(true);
-  const [playback, setPlayback] = useState<ListenPlayback>({
-    status: 'empty',
-    seconds: 0,
-  });
-  const audio = useRef<HTMLAudioElement>(null);
-  const player = useRef<ListenPlayer | null>(null);
-  const job = useRef<AbortController | null>(null);
-  const mounted = useRef(false);
   const enter = useRef(onEnter);
-  useEffect(() => {
-    mounted.current = true;
-    enter.current();
-    const instance = new ListenPlayer(audio.current!, setPlayback);
-    player.current = instance;
-    return () => {
-      mounted.current = false;
-      job.current?.abort();
-      instance.dispose();
-      player.current = null;
-    };
-  }, []);
+  useEffect(() => enter.current(), []);
+  const set = useListeningSet<ListenPlan>(loop);
+  const {
+    result,
+    busy,
+    progress,
+    error,
+    playback,
+    discard,
+    build,
+    stop,
+    download,
+  } = set;
   function persist(next: ListenSettings) {
     try {
       localStorage.setItem(LISTEN_STORAGE, JSON.stringify(next));
@@ -90,92 +77,23 @@ export function Listen({
       setStorageError(true);
     }
   }
-  function discard() {
-    job.current?.abort();
-    job.current = null;
-    setBusy(false);
-    setProgress(0);
-    player.current?.clear();
-    setResult(null);
-    setError(false);
-  }
   function update(patch: Partial<ListenSettings>) {
     discard();
     const next = { ...settings, ...patch };
     setSettings(next);
     persist(next);
   }
-  async function prepare() {
-    discard();
-    const controller = new AbortController();
-    job.current = controller;
+  function prepare() {
     const snapshot = {
       ...settings,
       seed: crypto.getRandomValues(new Uint32Array(1))[0],
     };
     setSettings(snapshot);
     persist(snapshot);
-    setBusy(true);
-    try {
-      const output = await renderListen(
-        snapshot,
-        controller.signal,
-        (value) => {
-          if (mounted.current && job.current === controller) setProgress(value);
-        },
-      );
-      if (
-        !mounted.current ||
-        controller.signal.aborted ||
-        job.current !== controller
-      )
-        return;
-      player.current!.load(
-        output.blob,
-        output.plan,
-        `${t.listenScene} · ${t[modeLabels[snapshot.mode]]}`,
-      );
-      player.current!.setLoop(loop);
-      setResult(output);
-      requestAnimationFrame(() => {
-        if (mounted.current)
-          document.getElementById('listen-player-heading')?.focus();
-      });
-    } catch {
-      if (
-        mounted.current &&
-        job.current === controller &&
-        !controller.signal.aborted
-      )
-        setError(true);
-    } finally {
-      if (mounted.current && job.current === controller) {
-        job.current = null;
-        setBusy(false);
-      }
-    }
-  }
-  function stop() {
-    if (busy) discard();
-    else player.current?.stop();
-  }
-  async function play() {
-    setError(false);
-    try {
-      await player.current?.play();
-    } catch {
-      if (mounted.current) setError(true);
-    }
-  }
-  function download() {
-    if (!result) return;
-    const url = URL.createObjectURL(result.blob);
-    const link = document.createElement('a');
-    link.href = url;
-    link.download = `chordscape-listen-${result.plan.settings.mode}-${result.plan.settings.seed}.wav`;
-    link.click();
-    // Allow browsers time to consume the download URL; the player owns another.
-    setTimeout(() => URL.revokeObjectURL(url), 60000);
+    return build(
+      `${t.listenScene} · ${t[modeLabels[snapshot.mode]]}`,
+      (signal, progress) => renderListen(snapshot, signal, progress),
+    );
   }
   const cue = result ? cueAt(result.plan, playback.seconds) : undefined;
   const frame = Math.round(playback.seconds * LISTEN_RATE);
@@ -406,75 +324,13 @@ export function Listen({
         )}
       </section>
       <section className="listen-player" aria-label={t.listenPlayer}>
-        <div className="section-title">
-          <h2 id="listen-player-heading" tabIndex={-1}>
-            {t.listenPlayer}
-          </h2>
-          <span>
-            {time(playback.seconds)} /{' '}
-            {time(
-              result ? result.plan.frames / LISTEN_RATE : settings.minutes * 60,
-            )}
-          </span>
-        </div>
-        <div className="controls">
-          <button
-            className="primary"
-            disabled={!result || playback.status === 'playing'}
-            onClick={() => void play()}
-          >
-            {t.play}
-          </button>
-          <button
-            disabled={playback.status !== 'playing'}
-            onClick={() => player.current?.pause()}
-          >
-            {t.pause}
-          </button>
-          <button disabled={!result && !busy} onClick={stop}>
-            ■ {t.stop}
-          </button>
-          <button disabled={!result} onClick={() => player.current?.step(-1)}>
-            {t.listenPrevious}
-          </button>
-          <button disabled={!result} onClick={() => player.current?.step(1)}>
-            {t.listenNext}
-          </button>
-        </div>
-        <audio
-          ref={audio}
-          controls
-          preload="metadata"
-          onError={() => {
-            if (audio.current?.hasAttribute('src')) setError(true);
-          }}
-          aria-label={t.listenPlayer}
-          hidden={!result}
+        <ListenControls
+          set={set}
+          t={t}
+          minutes={settings.minutes}
+          loop={loop}
+          setLoop={setLoop}
         />
-        <label className="toggle">
-          <input
-            type="checkbox"
-            checked={loop}
-            onChange={(e) => {
-              setLoop(e.target.checked);
-              player.current?.setLoop(e.target.checked);
-            }}
-          />
-          {t.listenRepeat}
-        </label>
-        <p role="status" className="muted">
-          {busy
-            ? t.listenPreparing
-            : playback.status === 'playing'
-              ? t.playing
-              : playback.status === 'paused'
-                ? t.paused
-                : playback.status === 'ended'
-                  ? t.listenEnded
-                  : result
-                    ? t.listenReady
-                    : t.listenNotReady}
-        </p>
         {result && (
           <p className="muted">
             {result.plan.cues.filter((c) => !c.reference).length}{' '}
@@ -514,7 +370,12 @@ export function Listen({
           </div>
         )}
         <p className="muted">{t.listenBackgroundHint}</p>
-        <button disabled={!result} onClick={download}>
+        <button
+          disabled={!result}
+          onClick={() =>
+            download(`chordscape-listen-${settings.mode}-${settings.seed}.wav`)
+          }
+        >
           {t.listenDownload}
         </button>
         <p className="muted">

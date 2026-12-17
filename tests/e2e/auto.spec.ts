@@ -205,6 +205,8 @@ test('continuous generation changes only at phrase boundaries and stops on editi
     .getByRole('button', { name: '連続生成を開始', exact: true })
     .click();
   await expect(page.locator('.continuous-status')).toContainText('フレーズ 1');
+  // The phrase status can render before hash navigation mounts the timeline.
+  await expect(page.locator('.timeline .event strong')).toHaveCount(4);
   const first = await page.locator('.timeline .event strong').allTextContents();
   await page.waitForTimeout(1000);
   await expect(page.locator('.timeline .event strong')).toHaveText(first);

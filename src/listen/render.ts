@@ -1,4 +1,4 @@
-import { PIANO_NOTES, pianoFile } from '../audio/instruments';
+import { PIANO_NOTES, pianoFile, type Instrument } from '../audio/instruments';
 import { createNoteVoice } from '../audio/voices';
 import {
   buildListenPlan,
@@ -6,6 +6,7 @@ import {
   listenSpeechTokens,
   type ListenPlan,
   type ListenSettings,
+  type TimedPlan,
 } from './plan';
 import { speechFile, type SpeechToken } from './speech';
 export interface RenderedListen {
@@ -50,9 +51,15 @@ export function writePCM(
     );
   }
 }
-export function wavAttribution(): Uint8Array<ArrayBuffer> {
+export function wavAttribution(
+  instrument: Instrument = 'piano',
+): Uint8Array<ArrayBuffer> {
   const credits = new TextEncoder().encode(
-    'Chordscape. Speech: VOICEVOX Nemo, female 1, locally synthesized and edited. https://voicevox.hiroshiba.jp/nemo/term/ . Piano: Salamander Grand Piano, Alexander Holm. Piano CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ . Sources: https://github.com/Tonejs/audio/tree/master/salamander .\0',
+    'Chordscape. Speech: VOICEVOX Nemo, female 1, locally synthesized and edited. https://voicevox.hiroshiba.jp/nemo/term/ . ' +
+      (instrument === 'piano'
+        ? 'Piano: Salamander Grand Piano, Alexander Holm. Piano CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ . Sources: https://github.com/Tonejs/audio/tree/master/salamander .'
+        : '') +
+      '\0',
   );
   const length = credits.length + (credits.length % 2);
   const result = new Uint8Array(20 + length);
@@ -68,6 +75,7 @@ async function renderChord(
   notes: number[],
   seconds: number,
   samples: Map<number, AudioBuffer>,
+  instrument: Instrument,
 ): Promise<Float32Array> {
   const context = new OfflineAudioContext(
     1,
@@ -90,7 +98,7 @@ async function renderChord(
   filter.connect(compressor);
   compressor.connect(context.destination);
   const voices = notes.map((note) =>
-    createNoteVoice(context, bus, 'piano', note, 0, seconds, samples),
+    createNoteVoice(context, bus, instrument, note, 0, seconds, samples),
   );
   const rendered = await context.startRendering();
   voices.forEach((voice) => voice.dispose());
@@ -106,6 +114,25 @@ export async function renderListen(
   signal: AbortSignal,
   progress: (value: number) => void,
 ): Promise<RenderedListen> {
+  return renderSet(
+    listenSpeechTokens(settings),
+    (durations) => buildListenPlan(settings, durations),
+    signal,
+    progress,
+  );
+}
+
+export async function renderSet<P extends TimedPlan>(
+  tokens: Set<SpeechToken>,
+  build: (durations: Record<SpeechToken, number>) => P,
+  signal: AbortSignal,
+  progress: (value: number) => void,
+  {
+    instrument = 'piano',
+    voiceGain = 0.75,
+    musicGain = 1,
+  }: { instrument?: Instrument; voiceGain?: number; musicGain?: number } = {},
+): Promise<{ blob: Blob; plan: P }> {
   signal.throwIfAborted();
   const decoder = new OfflineAudioContext(1, 1, LISTEN_RATE);
   const load = async (path: string) => {
@@ -117,13 +144,13 @@ export async function renderListen(
     signal.throwIfAborted();
     return audio;
   };
-  const tokens = listenSpeechTokens(settings);
+  const sampleNotes = instrument === 'piano' ? PIANO_NOTES : [];
   const speech = new Map<SpeechToken, Float32Array>();
   const samples = new Map<number, AudioBuffer>();
-  const count = tokens.size + PIANO_NOTES.length;
+  const count = tokens.size + sampleNotes.length;
   let loaded = 0;
   // Sequential decode limits transient memory during loading on small devices.
-  for (const note of PIANO_NOTES) {
+  for (const note of sampleNotes) {
     samples.set(note, await load(`samples/salamander/${pianoFile(note)}`));
     progress((++loaded / count) * 0.15);
   }
@@ -135,7 +162,7 @@ export async function renderListen(
   const durations = Object.fromEntries(
     [...speech].map(([token, clip]) => [token, clip.length]),
   );
-  const plan = buildListenPlan(settings, durations);
+  const plan = build(durations);
   if (!plan.cues.length) throw new Error('Empty listen plan');
   const buffer = wavHeader(plan.frames);
   const view = new DataView(buffer);
@@ -145,24 +172,30 @@ export async function renderListen(
     const cue = plan.cues[i];
     for (const segment of cue.segments) {
       if (segment.kind === 'speech')
-        writePCM(view, segment.start, speech.get(segment.token)!, 0.75);
+        writePCM(view, segment.start, speech.get(segment.token)!, voiceGain);
       else {
-        const key = cue.notes.join(',');
+        const length = segment.end - segment.start;
+        const key = length + '|' + segment.notes.join(',');
         let chord = cache.get(key);
         if (chord) cache.delete(key);
         else
-          chord = await renderChord(cue.notes, settings.chordSeconds, samples);
+          chord = await renderChord(
+            segment.notes,
+            length / LISTEN_RATE,
+            samples,
+            instrument,
+          );
         signal.throwIfAborted();
         cache.set(key, chord);
         if (cache.size > 12) cache.delete(cache.keys().next().value!);
-        writePCM(view, segment.start, chord);
+        writePCM(view, segment.start, chord, musicGain);
       }
     }
     progress(0.15 + (0.85 * (i + 1)) / plan.cues.length);
     if (i % 4 === 0) await yieldToUI();
   }
   signal.throwIfAborted();
-  const attribution = wavAttribution();
+  const attribution = wavAttribution(instrument);
   view.setUint32(4, buffer.byteLength - 8 + attribution.byteLength, true);
   const blob = new Blob([buffer, attribution], { type: 'audio/wav' });
   samples.clear();

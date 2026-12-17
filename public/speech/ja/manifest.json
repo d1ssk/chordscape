@@ -5903,6 +5903,2070 @@
       "bytes": 11436,
       "gain": 1.2060337268227914,
       "sha256": "19c60d623224863af1af4f06ac4bda0fb9033c69a9ee339266981f41114e76c2"
+    },
+    {
+      "token": "inversion5",
+      "phrase": "第五転回形",
+      "file": "inversion5.mp3",
+      "bytes": 11018,
+      "gain": 1.1848743580932317,
+      "sha256": "1ef5cba181cd2e615722793a597b8a45894ea1d471279882eeb6e45781cfc2d9"
+    },
+    {
+      "token": "inversion6",
+      "phrase": "第六転回形",
+      "file": "inversion6.mp3",
+      "bytes": 11645,
+      "gain": 1.1726220853070464,
+      "sha256": "edce7856de8f54b32312990ec76556d8a2274c92e996416e1ba64e9020716c52"
+    },
+    {
+      "token": "interval-0",
+      "phrase": "カンゼンイチド",
+      "file": "interval-0.mp3",
+      "bytes": 9347,
+      "gain": 1.2393641364086618,
+      "sha256": "75628cd4a6c20fc4fcbf3a96e63043df4852f76d398f45e7029d10624bbc3f02"
+    },
+    {
+      "token": "interval-1",
+      "phrase": "タンニド",
+      "file": "interval-1.mp3",
+      "bytes": 6630,
+      "gain": 1.1835148470870545,
+      "sha256": "41b46c178e48b3d46c2daab6d61a0bd3690d69a050956a1883cc63e4dd046ac3"
+    },
+    {
+      "token": "interval-2",
+      "phrase": "チョウニド",
+      "file": "interval-2.mp3",
+      "bytes": 6839,
+      "gain": 1.0055463735742607,
+      "sha256": "bbbc666ce8147c9173be92d5ad9818a87ac1eaec54b7ef3aa012648410e50795"
+    },
+    {
+      "token": "interval-3",
+      "phrase": "タンサンド",
+      "file": "interval-3.mp3",
+      "bytes": 7257,
+      "gain": 1.2950522264317037,
+      "sha256": "45545e9d8868eb97dbe83a3a9ec9ef93936c93e6873cb7c3cd02e2ec7552ea45"
+    },
+    {
+      "token": "interval-4",
+      "phrase": "チョウサンド",
+      "file": "interval-4.mp3",
+      "bytes": 7466,
+      "gain": 0.9219600326453768,
+      "sha256": "277d75dca181709313578cc574bb0122e7bc6d47f91e4610dc2d95fe68a15cd6"
+    },
+    {
+      "token": "interval-5",
+      "phrase": "カンゼンヨンド",
+      "file": "interval-5.mp3",
+      "bytes": 9138,
+      "gain": 1.151521442802134,
+      "sha256": "ee8c24a61307fdba5a3ccf002868890665f20513dbf8ab04da4f2f82f2d0fe3e"
+    },
+    {
+      "token": "interval-6",
+      "phrase": "ゾウヨンド、ゲンゴド",
+      "file": "interval-6.mp3",
+      "bytes": 13317,
+      "gain": 0.9929360032965191,
+      "sha256": "e12f7822ebab7986fa5babfae03788fb852705f1edf740f35d0252c56617a2e1"
+    },
+    {
+      "token": "interval-7",
+      "phrase": "カンゼンゴド",
+      "file": "interval-7.mp3",
+      "bytes": 8302,
+      "gain": 1.2023443288408937,
+      "sha256": "80229f94245938e5c74fbde50671fa03d2fbd2628e082b5319d54241923da5d8"
+    },
+    {
+      "token": "interval-8",
+      "phrase": "タンロクド",
+      "file": "interval-8.mp3",
+      "bytes": 7257,
+      "gain": 1.1763891815847127,
+      "sha256": "13a3dfddcb5a5ce23d3b75578e592c047c479c982a8436a97967c43a1f6e2d16"
+    },
+    {
+      "token": "interval-9",
+      "phrase": "チョウロクド",
+      "file": "interval-9.mp3",
+      "bytes": 7466,
+      "gain": 0.8228485973599983,
+      "sha256": "b296e9f585d4d5d885ffda3f537062a0d2d584e95ed9c90dc57904c0ea9784a7"
+    },
+    {
+      "token": "interval-10",
+      "phrase": "タンナナド",
+      "file": "interval-10.mp3",
+      "bytes": 7466,
+      "gain": 1.170518288367549,
+      "sha256": "c5e1184560bdaa4d169979195b8ba6aa7a5706a3976c4d947146af055c0c903a"
+    },
+    {
+      "token": "interval-11",
+      "phrase": "チョウナナド",
+      "file": "interval-11.mp3",
+      "bytes": 7675,
+      "gain": 1.1255284513012465,
+      "sha256": "b700916d3b2b77b65636631701527df8092b75ceb76c1c4ab15f3aa8334eab4c"
+    },
+    {
+      "token": "interval-12",
+      "phrase": "カンゼンハチド",
+      "file": "interval-12.mp3",
+      "bytes": 9347,
+      "gain": 1.3978828792678246,
+      "sha256": "7e6ca75f163997232b6ed7ac857fd5cf91ce6bbbce1a2f63ccaed4e7a411e955"
+    },
+    {
+      "token": "solfege-0",
+      "phrase": "ド",
+      "file": "solfege-0.mp3",
+      "bytes": 3913,
+      "gain": 1.1032516045390268,
+      "sha256": "dc1f9d566706a2b56156602403c7d9ab2064f242eb5efd81ea088188e0b3da16"
+    },
+    {
+      "token": "solfege-1",
+      "phrase": "レフラット",
+      "file": "solfege-1.mp3",
+      "bytes": 7257,
+      "gain": 1.0127028480163005,
+      "sha256": "86ac96f4ece983a2fc46f798328c590e120df5d0d6cc8aedcd0d8fc375d81926"
+    },
+    {
+      "token": "solfege-2",
+      "phrase": "レ",
+      "file": "solfege-2.mp3",
+      "bytes": 4122,
+      "gain": 1.0398850886308324,
+      "sha256": "bcff374543d0eb8a2680bef827658a4b5fd3b0666df400fdf78bbc6322ae7e9f"
+    },
+    {
+      "token": "solfege-3",
+      "phrase": "ミフラット",
+      "file": "solfege-3.mp3",
+      "bytes": 7466,
+      "gain": 0.939960774331183,
+      "sha256": "a064f2670a8ebf5c0dd492d2b23ed4142d6d0111cc459992f40c1563abb0149b"
+    },
+    {
+      "token": "solfege-4",
+      "phrase": "ミ",
+      "file": "solfege-4.mp3",
+      "bytes": 4331,
+      "gain": 1.008619172518841,
+      "sha256": "cfbb055cd3dcf2da2d40eab490f204f28b6c4bd5631247cd423d7023de9c7c03"
+    },
+    {
+      "token": "solfege-5",
+      "phrase": "ファ",
+      "file": "solfege-5.mp3",
+      "bytes": 4540,
+      "gain": 1.4902188467504573,
+      "sha256": "9ea3c62a2b0abce682eee8e556fec1cda8ea71df9a45d96b37d3ccb74d4a6a9c"
+    },
+    {
+      "token": "solfege-6",
+      "phrase": "ファシャープ",
+      "file": "solfege-6.mp3",
+      "bytes": 7884,
+      "gain": 1.3128549460013494,
+      "sha256": "be638a45607fdd7e906d81db89620f1f63cc6468de5e1601afda8592bc1c905d"
+    },
+    {
+      "token": "solfege-7",
+      "phrase": "ソ",
+      "file": "solfege-7.mp3",
+      "bytes": 4540,
+      "gain": 1.2529644896625005,
+      "sha256": "7810e905290f46b3c5322373b0a9fe1377761505019dfff0bca7565b84b12147"
+    },
+    {
+      "token": "solfege-8",
+      "phrase": "ラフラット",
+      "file": "solfege-8.mp3",
+      "bytes": 7257,
+      "gain": 1.0795424556455606,
+      "sha256": "d5f26f0015963992b11bf5c2714229f1f0a19dc1fc228386083a63abdeafc7f9"
+    },
+    {
+      "token": "solfege-9",
+      "phrase": "ラ",
+      "file": "solfege-9.mp3",
+      "bytes": 3913,
+      "gain": 1.3244163769884827,
+      "sha256": "ca371bf18a455c0352d08cf07b78aaf7ec400cd91507256a015f3505420731b7"
+    },
+    {
+      "token": "solfege-10",
+      "phrase": "シフラット",
+      "file": "solfege-10.mp3",
+      "bytes": 7675,
+      "gain": 1.5039146693485164,
+      "sha256": "908d5adca93c45b7edbdf42c03fb675dd39f35a6e320f62e6e00cdd1bacb8816"
+    },
+    {
+      "token": "solfege-11",
+      "phrase": "シ",
+      "file": "solfege-11.mp3",
+      "bytes": 4958,
+      "gain": 1.9080342830172072,
+      "sha256": "83d7e6feca25e1fafab4207dc81686b56171f6cbcbae05ae9368fa1002b9d194"
+    },
+    {
+      "token": "ascending",
+      "phrase": "ジョウコウ",
+      "file": "ascending.mp3",
+      "bytes": 6421,
+      "gain": 0.9078230370454512,
+      "sha256": "8f210d341b09cbf011c7fde0f85b54ebd965a0f9e616d4c8f179f55dac8ccaf0"
+    },
+    {
+      "token": "descending",
+      "phrase": "カコウ",
+      "file": "descending.mp3",
+      "bytes": 6003,
+      "gain": 1.253273263247939,
+      "sha256": "42b96e84c4a44acd8fa3e16e2cf99c51b47cad4c3e8b39e6e2ab97b6e2947c07"
+    },
+    {
+      "token": "harmonic",
+      "phrase": "同時",
+      "file": "harmonic.mp3",
+      "bytes": 6003,
+      "gain": 1.321843790004487,
+      "sha256": "a246a4aca0c9efb367a5d83a6ebbde73d02cd1292fdde05e17ae6f789b1f287b"
+    },
+    {
+      "token": "quality-6",
+      "phrase": "シックス",
+      "file": "quality-6.mp3",
+      "bytes": 7466,
+      "gain": 2.5159713679306135,
+      "sha256": "9e5e40af6af85b40ab1564c55e2c7a8d414f08aebeceeefea9a540f75d681d25"
+    },
+    {
+      "token": "quality-7",
+      "phrase": "セブンス",
+      "file": "quality-7.mp3",
+      "bytes": 7257,
+      "gain": 1.1926586637351697,
+      "sha256": "d6336f1265276936ff2261c57b7cff8221bbf9094ec2953ffa5678d831734c91"
+    },
+    {
+      "token": "quality-9",
+      "phrase": "ナインス",
+      "file": "quality-9.mp3",
+      "bytes": 6630,
+      "gain": 1.1263169502274886,
+      "sha256": "6580b809ef93263384ba6e3cd9aad5c96a4d32ac02a6d2eb9f047a7167867425"
+    },
+    {
+      "token": "quality-11",
+      "phrase": "イレブンス",
+      "file": "quality-11.mp3",
+      "bytes": 7257,
+      "gain": 1.1107611517750227,
+      "sha256": "e8fcb5ea88e574ea2b854632c9698d2286d6993d04b231af9bd5e9a0d6c85d32"
+    },
+    {
+      "token": "chord-C-p0-11",
+      "phrase": "シーイレブンス",
+      "file": "chord-C-p0-11.mp3",
+      "bytes": 9974,
+      "gain": 1.4321554305100692,
+      "sha256": "016770d5e48fae10837736b0b946099db010641876486b81592b56baa083bf44"
+    },
+    {
+      "token": "chord-D-m1-11",
+      "phrase": "ディーフラットイレブンス",
+      "file": "chord-D-m1-11.mp3",
+      "bytes": 12063,
+      "gain": 1.268172399786046,
+      "sha256": "a8957c8e05887033e205fa353f0c31b50e43d9ed3491b1ace4553280c6e6e826"
+    },
+    {
+      "token": "chord-D-p0-11",
+      "phrase": "ディーイレブンス",
+      "file": "chord-D-p0-11.mp3",
+      "bytes": 8929,
+      "gain": 1.2494555951020985,
+      "sha256": "e807770fbf50d0154c10294b61668a57d9ffd7b5576e37896011fe26fe26b75d"
+    },
+    {
+      "token": "chord-E-m1-11",
+      "phrase": "イーフラットイレブンス",
+      "file": "chord-E-m1-11.mp3",
+      "bytes": 12063,
+      "gain": 1.2857341214046314,
+      "sha256": "7262e421c7d238e2c3d121b25ae3ed4d2ef7d838e776b41991d34707a9bb0343"
+    },
+    {
+      "token": "chord-E-p0-11",
+      "phrase": "イーイレブンス",
+      "file": "chord-E-p0-11.mp3",
+      "bytes": 8929,
+      "gain": 1.366962050831672,
+      "sha256": "995d5a12c635ee748d2e22e1e6a9dd14134f76a36c1156a552dd52c2d459041a"
+    },
+    {
+      "token": "chord-F-p0-11",
+      "phrase": "エフイレブンス",
+      "file": "chord-F-p0-11.mp3",
+      "bytes": 9347,
+      "gain": 1.1149563165520013,
+      "sha256": "ea61cc55c8230c658b4a9836d38f5aedb138b8019e5f674d4ffa36d23a5eca28"
+    },
+    {
+      "token": "chord-F-p1-11",
+      "phrase": "エフシャープイレブンス",
+      "file": "chord-F-p1-11.mp3",
+      "bytes": 11645,
+      "gain": 1.222981587530333,
+      "sha256": "6801299bd670e436749eec7f71d2fbc38adc4fe908333bb503a71f13a3bf4f7b"
+    },
+    {
+      "token": "chord-G-p0-11",
+      "phrase": "ジーイレブンス",
+      "file": "chord-G-p0-11.mp3",
+      "bytes": 9347,
+      "gain": 1.3366920806571627,
+      "sha256": "93eca329f94ad492b793b718841ea83bf8ea343c70d5d4e2b1abb330841653cf"
+    },
+    {
+      "token": "chord-A-m1-11",
+      "phrase": "エーフラットイレブンス",
+      "file": "chord-A-m1-11.mp3",
+      "bytes": 12063,
+      "gain": 1.1771501314144632,
+      "sha256": "939a1ecdd2148e7e133ad225f2f746a50f906c29a27310e26751c1f00088f57b"
+    },
+    {
+      "token": "chord-A-p0-11",
+      "phrase": "エーイレブンス",
+      "file": "chord-A-p0-11.mp3",
+      "bytes": 9138,
+      "gain": 1.0905167724693112,
+      "sha256": "fad9b0fc27c1cee348cc6ac65baf5c8eecbc7a029e010b8b2ebdeb4e1d6be582"
+    },
+    {
+      "token": "chord-B-m1-11",
+      "phrase": "ビーフラットイレブンス",
+      "file": "chord-B-m1-11.mp3",
+      "bytes": 12063,
+      "gain": 1.1550595011750875,
+      "sha256": "f725483a967c14d8dff61a6dbd31e5ec28d3d27de214fc2eac3926fedd2829a4"
+    },
+    {
+      "token": "chord-B-p0-11",
+      "phrase": "ビーイレブンス",
+      "file": "chord-B-p0-11.mp3",
+      "bytes": 9138,
+      "gain": 1.3191686618108454,
+      "sha256": "542f2c907f03292e2a906e6784df1afe3ec5e48a4d0ea3acaf8c6a1b16a7d915"
+    },
+    {
+      "token": "quality-13",
+      "phrase": "サーティーンス",
+      "file": "quality-13.mp3",
+      "bytes": 8929,
+      "gain": 1.2800749052745837,
+      "sha256": "ef2450bd4715f39f6933b6d0d4c7cf22f5aac28c24cacb9709baf3f59b700829"
+    },
+    {
+      "token": "chord-C-p0-13",
+      "phrase": "シーサーティーンス",
+      "file": "chord-C-p0-13.mp3",
+      "bytes": 10601,
+      "gain": 1.4171856461193981,
+      "sha256": "8200a0a060072cc60a97ba4a31c28793a48b902781dab8c4a1365565b9b6422a"
+    },
+    {
+      "token": "chord-D-m1-13",
+      "phrase": "ディーフラットサーティーンス",
+      "file": "chord-D-m1-13.mp3",
+      "bytes": 13526,
+      "gain": 1.4208363348052488,
+      "sha256": "7a0d11e37d0165e51bddd75293b6ad078e5daf048c02d2e7e87a39fbb9a9d473"
+    },
+    {
+      "token": "chord-D-p0-13",
+      "phrase": "ディーサーティーンス",
+      "file": "chord-D-p0-13.mp3",
+      "bytes": 10183,
+      "gain": 1.3009365302720581,
+      "sha256": "594cb35df1d8b94665cd54ec11801d965ca88dbb77a7e283d81ea02245caf5c8"
+    },
+    {
+      "token": "chord-E-m1-13",
+      "phrase": "イーフラットサーティーンス",
+      "file": "chord-E-m1-13.mp3",
+      "bytes": 13526,
+      "gain": 1.4457501403812305,
+      "sha256": "e68906697156f724ab67375d79e6e26f1e87b0b81e0b5fd9a73b33097a21a954"
+    },
+    {
+      "token": "chord-E-p0-13",
+      "phrase": "イーサーティーンス",
+      "file": "chord-E-p0-13.mp3",
+      "bytes": 9974,
+      "gain": 1.507621708069137,
+      "sha256": "77f7d34258ffe84099bb9e67d23e7132996b5f8a84396ba14322cc9a7f9a697a"
+    },
+    {
+      "token": "chord-F-p0-13",
+      "phrase": "エフサーティーンス",
+      "file": "chord-F-p0-13.mp3",
+      "bytes": 9765,
+      "gain": 1.433308505179308,
+      "sha256": "1f29e22327d833da37171f2748eb9fece33784a76230fe9a149cd1300f475642"
+    },
+    {
+      "token": "chord-F-p1-13",
+      "phrase": "エフシャープサーティーンス",
+      "file": "chord-F-p1-13.mp3",
+      "bytes": 12481,
+      "gain": 1.287218268811922,
+      "sha256": "717c23434c34be2c3b8659cbd736d14a48dfcf5960560bcf68446ea2d722ceb9"
+    },
+    {
+      "token": "chord-G-p0-13",
+      "phrase": "ジーサーティーンス",
+      "file": "chord-G-p0-13.mp3",
+      "bytes": 10183,
+      "gain": 1.3878961543781587,
+      "sha256": "36a4464b3208621b94a5a54734bbe190d72dda6c92ce7f12b0da29f1ebe8db30"
+    },
+    {
+      "token": "chord-A-m1-13",
+      "phrase": "エーフラットサーティーンス",
+      "file": "chord-A-m1-13.mp3",
+      "bytes": 13317,
+      "gain": 1.3128916417968077,
+      "sha256": "168956605eef546fce5e9a8fba90b3406a17ef910fd07108bc526e3bf739da22"
+    },
+    {
+      "token": "chord-A-p0-13",
+      "phrase": "エーサーティーンス",
+      "file": "chord-A-p0-13.mp3",
+      "bytes": 9974,
+      "gain": 1.1532680537073174,
+      "sha256": "26001abcad12783d2b060cd1839cc1119311dc043f8b742f1a54a17e5d8d3dd2"
+    },
+    {
+      "token": "chord-B-m1-13",
+      "phrase": "ビーフラットサーティーンス",
+      "file": "chord-B-m1-13.mp3",
+      "bytes": 13526,
+      "gain": 1.2842733204439016,
+      "sha256": "2eb7963e5d92ca9dc7676b245ccded87427a1ddd6756491d1b575c4b502cd73a"
+    },
+    {
+      "token": "chord-B-p0-13",
+      "phrase": "ビーサーティーンス",
+      "file": "chord-B-p0-13.mp3",
+      "bytes": 10183,
+      "gain": 1.4738069322819862,
+      "sha256": "e09208d875db15982a25f9a72c840d0dd0e420a25ddd85bd8f8302bd42a3113a"
+    },
+    {
+      "token": "quality-major",
+      "phrase": "メジャー",
+      "file": "quality-major.mp3",
+      "bytes": 6003,
+      "gain": 0.9671946206793431,
+      "sha256": "c1b82153f9916d23b1f367ce24190736e7179990acb4e1b1d2a826ae85b7c835"
+    },
+    {
+      "token": "quality-minor",
+      "phrase": "マイナー",
+      "file": "quality-minor.mp3",
+      "bytes": 6839,
+      "gain": 1.120247014525992,
+      "sha256": "3bb68e84a091ce4ecd65e81aa4f93226e75ab45185ed78d53be012f9e98b11ae"
+    },
+    {
+      "token": "quality-dim",
+      "phrase": "ディミニッシュ",
+      "file": "quality-dim.mp3",
+      "bytes": 7884,
+      "gain": 1.1651358672196492,
+      "sha256": "d5caf8fa0129b3999637d9c8f20d87f168a2f37924c9af59dfffcf7ec65ee96c"
+    },
+    {
+      "token": "quality-aug",
+      "phrase": "オーギュメント",
+      "file": "quality-aug.mp3",
+      "bytes": 8302,
+      "gain": 0.951869104891957,
+      "sha256": "b555d3e7c262dba260a8c8067e80cd73d3bc148836297197b68915a146ee0251"
+    },
+    {
+      "token": "quality-sus2",
+      "phrase": "サスツー",
+      "file": "quality-sus2.mp3",
+      "bytes": 7048,
+      "gain": 1.5237252504331096,
+      "sha256": "706010cf181715a3461eccaf3d19beabc3a8ab741c9d80f99a3da6d969b501b1"
+    },
+    {
+      "token": "quality-sus4",
+      "phrase": "サスフォー",
+      "file": "quality-sus4.mp3",
+      "bytes": 7048,
+      "gain": 1.4846001463466647,
+      "sha256": "5c668c05a385137443ddaf48fb3d43165352e658afc2793dcfa156bc6700c693"
+    },
+    {
+      "token": "quality-maj7",
+      "phrase": "メジャーセブンス",
+      "file": "quality-maj7.mp3",
+      "bytes": 9556,
+      "gain": 1.0246806239769732,
+      "sha256": "bca8f2a1d252c94cba8345ea4679fc17ec71900ffdd0f4d6ecaa20162662dc51"
+    },
+    {
+      "token": "quality-m7",
+      "phrase": "マイナーセブンス",
+      "file": "quality-m7.mp3",
+      "bytes": 10183,
+      "gain": 1.1249446716344003,
+      "sha256": "009f420f471b65dc7e34d41073fa132e61cf69e691727584e80065122371781f"
+    },
+    {
+      "token": "quality-m7♭5",
+      "phrase": "マイナーセブンス、フラットファイブ",
+      "file": "quality-m7♭5.mp3",
+      "bytes": 19169,
+      "gain": 1.1935547516691634,
+      "sha256": "18a4dd75f6890811019bc59e2f41c2accc42053f7e529db7b6763e10ca0b468b"
+    },
+    {
+      "token": "quality-dim7",
+      "phrase": "ディミニッシュセブンス",
+      "file": "quality-dim7.mp3",
+      "bytes": 10601,
+      "gain": 1.065826178631752,
+      "sha256": "ec31338888594b2f436aa2fa56b94da911c81c0e145cc25e4a23bd80ec48e060"
+    },
+    {
+      "token": "quality-m6",
+      "phrase": "マイナーシックス",
+      "file": "quality-m6.mp3",
+      "bytes": 10392,
+      "gain": 1.250986482830935,
+      "sha256": "bb0123070a30d6143a319ffa1ed16d0a4d41799d2d8c916418cb88532e86ee51"
+    },
+    {
+      "token": "quality-add9",
+      "phrase": "アドナイン",
+      "file": "quality-add9.mp3",
+      "bytes": 7675,
+      "gain": 1.0774266011129312,
+      "sha256": "6a8e517afef6b2f74bac4f01752a6787d9f22a78f73b7ce201fb4d0e88c0f8b0"
+    },
+    {
+      "token": "quality-maj9",
+      "phrase": "メジャーナインス",
+      "file": "quality-maj9.mp3",
+      "bytes": 9347,
+      "gain": 0.9613352008863402,
+      "sha256": "bd2bcc83e32a8b2a9b882886b32805c5d03de6e4ec7fe0a21e618a5f2196f123"
+    },
+    {
+      "token": "quality-m9",
+      "phrase": "マイナーナインス",
+      "file": "quality-m9.mp3",
+      "bytes": 10183,
+      "gain": 1.0423581154548445,
+      "sha256": "15d5fde3670eea0c5c325cbd2ef6cf700d4d2d09b50ff3f7d69573691fa3b60b"
+    },
+    {
+      "token": "quality-7♭5",
+      "phrase": "セブンス、フラットファイブ",
+      "file": "quality-7♭5.mp3",
+      "bytes": 16243,
+      "gain": 1.2333567237264085,
+      "sha256": "9913c86602546a5e61d58a8241cc58f6fb16754e1b292cf6a4ac5e4af3181caf"
+    },
+    {
+      "token": "chord-C-p0-7♭5",
+      "phrase": "シーセブンス、フラットファイブ",
+      "file": "chord-C-p0-7♭5.mp3",
+      "bytes": 18124,
+      "gain": 1.240121154498379,
+      "sha256": "7d2b4c50398aa3428297d19fed96fa8c028a1412608310f069bfa9c53cfcf63b"
+    },
+    {
+      "token": "chord-D-m1-7♭5",
+      "phrase": "ディーフラットセブンス、フラットファイブ",
+      "file": "chord-D-m1-7♭5.mp3",
+      "bytes": 20632,
+      "gain": 1.2993030456525867,
+      "sha256": "4d7c4e045632b6d8597086e9cab9b0b98b4400ac27328dd3cb80487b1ca6d1e0"
+    },
+    {
+      "token": "chord-D-p0-7♭5",
+      "phrase": "ディーセブンス、フラットファイブ",
+      "file": "chord-D-p0-7♭5.mp3",
+      "bytes": 17497,
+      "gain": 1.2651615600538606,
+      "sha256": "0577ba1245bb7555217c0f2c901f4f99fb654d471a9a3a2736728ac2120e6a4d"
+    },
+    {
+      "token": "chord-E-m1-7♭5",
+      "phrase": "イーフラットセブンス、フラットファイブ",
+      "file": "chord-E-m1-7♭5.mp3",
+      "bytes": 20632,
+      "gain": 1.3176824333319759,
+      "sha256": "6ac95f19a0649838fdec9f66c2f6a788bfc4416c5a6df2391679fe5c26706110"
+    },
+    {
+      "token": "chord-E-p0-7♭5",
+      "phrase": "イーセブンス、フラットファイブ",
+      "file": "chord-E-p0-7♭5.mp3",
+      "bytes": 17497,
+      "gain": 1.293640358271202,
+      "sha256": "82666d3c823b0357433210c18b134e54b1e0134a18bbc3666c12c3211741c675"
+    },
+    {
+      "token": "chord-F-p0-7♭5",
+      "phrase": "エフセブンス、フラットファイブ",
+      "file": "chord-F-p0-7♭5.mp3",
+      "bytes": 17079,
+      "gain": 1.2278448291835338,
+      "sha256": "97c698427ecfa6c53850b4cdf1e8d15a6523c21afd3e1dd7384d60562e00d341"
+    },
+    {
+      "token": "chord-F-p1-7♭5",
+      "phrase": "エフシャープセブンス、フラットファイブ",
+      "file": "chord-F-p1-7♭5.mp3",
+      "bytes": 19796,
+      "gain": 1.2514828185275495,
+      "sha256": "26102132eb60a06bc1ccabbab6eefd0655c154bb30e085a87f07350314d7a299"
+    },
+    {
+      "token": "chord-G-p0-7♭5",
+      "phrase": "ジーセブンス、フラットファイブ",
+      "file": "chord-G-p0-7♭5.mp3",
+      "bytes": 17706,
+      "gain": 1.33946277612349,
+      "sha256": "c12d65b15e825c611fcdf56d2b2f9597613344fc1f1fdc02de6ae1a88f711f2a"
+    },
+    {
+      "token": "chord-A-m1-7♭5",
+      "phrase": "エーフラットセブンス、フラットファイブ",
+      "file": "chord-A-m1-7♭5.mp3",
+      "bytes": 20423,
+      "gain": 1.2364403264911052,
+      "sha256": "1bf0ed60086f24f060b2600f9726807dca8fee35eff6ec0993ab5de3f6de2db1"
+    },
+    {
+      "token": "chord-A-p0-7♭5",
+      "phrase": "エーセブンス、フラットファイブ",
+      "file": "chord-A-p0-7♭5.mp3",
+      "bytes": 17288,
+      "gain": 1.184331354776322,
+      "sha256": "ef2599bdb0f35cdaf69d258c3c6bed392136cb5a4c0c6af81e9713cc74e48ad1"
+    },
+    {
+      "token": "chord-B-m1-7♭5",
+      "phrase": "ビーフラットセブンス、フラットファイブ",
+      "file": "chord-B-m1-7♭5.mp3",
+      "bytes": 20632,
+      "gain": 1.2472987999430971,
+      "sha256": "857aa36db6a4901d312b5a0a05f9ad5d70989e091bdbad0f9ac2f6c393434dcf"
+    },
+    {
+      "token": "chord-B-p0-7♭5",
+      "phrase": "ビーセブンス、フラットファイブ",
+      "file": "chord-B-p0-7♭5.mp3",
+      "bytes": 17706,
+      "gain": 1.2683570603427239,
+      "sha256": "e8aff615cc87feab9abff375da0f13317e5b5a5f32e1c1720f39c8acdba7d8af"
+    },
+    {
+      "token": "quality-m(maj7)",
+      "phrase": "マイナーメジャーセブンス",
+      "file": "quality-m(maj7).mp3",
+      "bytes": 12899,
+      "gain": 1.1578037201479987,
+      "sha256": "d51a27b4973c516cf3ea7c01b0955c25942e1857b770ba4caff2dba3d0b30c02"
+    },
+    {
+      "token": "chord-C-p0-m(maj7)",
+      "phrase": "シーマイナーメジャーセブンス",
+      "file": "chord-C-p0-m(maj7).mp3",
+      "bytes": 14780,
+      "gain": 1.1808222524086232,
+      "sha256": "2d898ab663e07949b1a605bb9b46726ef376a82e592719e05bc4d16f99c818ad"
+    },
+    {
+      "token": "chord-D-m1-m(maj7)",
+      "phrase": "ディーフラットマイナーメジャーセブンス",
+      "file": "chord-D-m1-m(maj7).mp3",
+      "bytes": 17497,
+      "gain": 1.1529835082258921,
+      "sha256": "e4d47f1c53743820bb997d4aca321f193113322c9d712bb8f61f7dddc9b73f5d"
+    },
+    {
+      "token": "chord-D-p0-m(maj7)",
+      "phrase": "ディーマイナーメジャーセブンス",
+      "file": "chord-D-p0-m(maj7).mp3",
+      "bytes": 14153,
+      "gain": 1.202402497041064,
+      "sha256": "728993698cdca582f6f773408e6e49866656619e1b209f2d52277816377e3395"
+    },
+    {
+      "token": "chord-E-m1-m(maj7)",
+      "phrase": "イーフラットマイナーメジャーセブンス",
+      "file": "chord-E-m1-m(maj7).mp3",
+      "bytes": 17497,
+      "gain": 1.1771394136634277,
+      "sha256": "332d9ccddd89b96c7fefefa88fa1f4c4b7d86352db98c52bf8679c889b4e89f4"
+    },
+    {
+      "token": "chord-E-p0-m(maj7)",
+      "phrase": "イーマイナーメジャーセブンス",
+      "file": "chord-E-p0-m(maj7).mp3",
+      "bytes": 13944,
+      "gain": 1.2183922211622171,
+      "sha256": "a8f065da962519a4295a973bcd3f8f7f704981fe8a94b91bee6f28a0d8d6b2a7"
+    },
+    {
+      "token": "chord-F-p0-m(maj7)",
+      "phrase": "エフマイナーメジャーセブンス",
+      "file": "chord-F-p0-m(maj7).mp3",
+      "bytes": 14362,
+      "gain": 1.1953960882412935,
+      "sha256": "e49bad3138c61ec18a2aa1c8b8e42696785143440d3a181c4c2793e68c1cb5cd"
+    },
+    {
+      "token": "chord-F-p1-m(maj7)",
+      "phrase": "エフシャープマイナーメジャーセブンス",
+      "file": "chord-F-p1-m(maj7).mp3",
+      "bytes": 16870,
+      "gain": 1.3079334564151281,
+      "sha256": "46503d35aa5f318ff8a2bdaddec6f4d5e519db0d59d53fce1c2181d8a946692b"
+    },
+    {
+      "token": "chord-G-p0-m(maj7)",
+      "phrase": "ジーマイナーメジャーセブンス",
+      "file": "chord-G-p0-m(maj7).mp3",
+      "bytes": 14362,
+      "gain": 1.2410171291251058,
+      "sha256": "9570d7197e676198a20e2e745d670d06cddcc53fd9b995dba64947eb3bbf5c0f"
+    },
+    {
+      "token": "chord-A-m1-m(maj7)",
+      "phrase": "エーフラットマイナーメジャーセブンス",
+      "file": "chord-A-m1-m(maj7).mp3",
+      "bytes": 17288,
+      "gain": 1.1123605767266826,
+      "sha256": "7ff3d63c2be7fc3141dbe09fb9591e3e82217aec87d448696b4607958c6079ff"
+    },
+    {
+      "token": "chord-A-p0-m(maj7)",
+      "phrase": "エーマイナーメジャーセブンス",
+      "file": "chord-A-p0-m(maj7).mp3",
+      "bytes": 13944,
+      "gain": 1.1610780187192846,
+      "sha256": "d46abdd9dec6b144abd228919594847a0646706b8f7955bb2c9df1d2bbd63d3f"
+    },
+    {
+      "token": "chord-B-m1-m(maj7)",
+      "phrase": "ビーフラットマイナーメジャーセブンス",
+      "file": "chord-B-m1-m(maj7).mp3",
+      "bytes": 17497,
+      "gain": 1.1584870426697993,
+      "sha256": "bff1ea0fb4efd2f5351b0667bc75b04ce6320243b8b2516732555f3b32d946b4"
+    },
+    {
+      "token": "chord-B-p0-m(maj7)",
+      "phrase": "ビーマイナーメジャーセブンス",
+      "file": "chord-B-p0-m(maj7).mp3",
+      "bytes": 14153,
+      "gain": 1.1970958246706862,
+      "sha256": "82c98dabd0482712017b46077d1a301c2ead0b3e17af9242ae60b86856ed3284"
+    },
+    {
+      "token": "quality-7sus4",
+      "phrase": "セブンス、サスフォー",
+      "file": "quality-7sus4.mp3",
+      "bytes": 13526,
+      "gain": 1.3141921840928263,
+      "sha256": "726091409af06401cf1ea2ae5377c7c5fb09e925f809319a621f2422f69e09a2"
+    },
+    {
+      "token": "chord-C-p0-7sus4",
+      "phrase": "シーセブンス、サスフォー",
+      "file": "chord-C-p0-7sus4.mp3",
+      "bytes": 15407,
+      "gain": 1.324453138822031,
+      "sha256": "2df10b65f66b66fc89986622c85a4944c760125fdca728f7d9fcb72c86ef40d8"
+    },
+    {
+      "token": "chord-D-m1-7sus4",
+      "phrase": "ディーフラットセブンス、サスフォー",
+      "file": "chord-D-m1-7sus4.mp3",
+      "bytes": 18124,
+      "gain": 1.3955705084239727,
+      "sha256": "99672b353460db4836863cf63398b29ada4027b4410eb8f5ed82d2d2f42dc026"
+    },
+    {
+      "token": "chord-D-p0-7sus4",
+      "phrase": "ディーセブンス、サスフォー",
+      "file": "chord-D-p0-7sus4.mp3",
+      "bytes": 14780,
+      "gain": 1.3756717730668229,
+      "sha256": "aed4dfa6798a4c40eb7b398d9fd95aba61f384b1ce2b480e2d2a452d722ef7c6"
+    },
+    {
+      "token": "chord-E-m1-7sus4",
+      "phrase": "イーフラットセブンス、サスフォー",
+      "file": "chord-E-m1-7sus4.mp3",
+      "bytes": 17915,
+      "gain": 1.4422222551662038,
+      "sha256": "22e12e6774bc511545fd17220849e620e831e1df6a489671c87072a0fe36e38c"
+    },
+    {
+      "token": "chord-E-p0-7sus4",
+      "phrase": "イーセブンス、サスフォー",
+      "file": "chord-E-p0-7sus4.mp3",
+      "bytes": 14780,
+      "gain": 1.4299516214089205,
+      "sha256": "8744180b70ab2a14d4bcf5d896b470c1d0ac933c00679cfd0a31b2a8fd4398dc"
+    },
+    {
+      "token": "chord-F-p0-7sus4",
+      "phrase": "エフセブンス、サスフォー",
+      "file": "chord-F-p0-7sus4.mp3",
+      "bytes": 14362,
+      "gain": 1.326653886900009,
+      "sha256": "49f8c924e168ad5ea52623dc373c4b17118a9c601ac9c6f592f41fe370d36328"
+    },
+    {
+      "token": "chord-F-p1-7sus4",
+      "phrase": "エフシャープセブンス、サスフォー",
+      "file": "chord-F-p1-7sus4.mp3",
+      "bytes": 17079,
+      "gain": 1.3230911097356557,
+      "sha256": "542f65de2d251a798e75897cd5f951ad1dee0f23c6104aa8280408cc259deee3"
+    },
+    {
+      "token": "chord-G-p0-7sus4",
+      "phrase": "ジーセブンス、サスフォー",
+      "file": "chord-G-p0-7sus4.mp3",
+      "bytes": 14780,
+      "gain": 1.4613967360674733,
+      "sha256": "8bca277664b451688c31e4ec33e3634c29ce06ded0b724cc3283163da31680e3"
+    },
+    {
+      "token": "chord-A-m1-7sus4",
+      "phrase": "エーフラットセブンス、サスフォー",
+      "file": "chord-A-m1-7sus4.mp3",
+      "bytes": 17915,
+      "gain": 1.289323867062888,
+      "sha256": "bd8bc8fcd17a3e1ea22511c003f34cb654b56792b2d2f80aa228766ddd99861c"
+    },
+    {
+      "token": "chord-A-p0-7sus4",
+      "phrase": "エーセブンス、サスフォー",
+      "file": "chord-A-p0-7sus4.mp3",
+      "bytes": 14571,
+      "gain": 1.2539412569355162,
+      "sha256": "be62305d0b80aa42e0c355b69390c47439dc4cdddc3b8860f378eb6adf8cfe67"
+    },
+    {
+      "token": "chord-B-m1-7sus4",
+      "phrase": "ビーフラットセブンス、サスフォー",
+      "file": "chord-B-m1-7sus4.mp3",
+      "bytes": 18124,
+      "gain": 1.2645455052275878,
+      "sha256": "6af343a1e44d37f4d875aa839dc5c9d2ebbd7d637a29fd733a024b7dfc11b9ad"
+    },
+    {
+      "token": "chord-B-p0-7sus4",
+      "phrase": "ビーセブンス、サスフォー",
+      "file": "chord-B-p0-7sus4.mp3",
+      "bytes": 14780,
+      "gain": 1.3747830068560662,
+      "sha256": "733d7404b12981861f1c509472bcc14c58989d6b4fd592819d01552bf7288f5c"
+    },
+    {
+      "token": "quality-7♯5",
+      "phrase": "セブンス、シャープファイブ",
+      "file": "quality-7♯5.mp3",
+      "bytes": 15407,
+      "gain": 1.2950081325621299,
+      "sha256": "49a889bcc2ef7315301b47cf0c3d525b4aef83fb770ef60c18ab9e49c79c5403"
+    },
+    {
+      "token": "chord-C-p0-7♯5",
+      "phrase": "シーセブンス、シャープファイブ",
+      "file": "chord-C-p0-7♯5.mp3",
+      "bytes": 17079,
+      "gain": 1.3202947853973614,
+      "sha256": "20986b051d939825c0a9332e4b2357234f368ace2f9880ac2b69fb42101932e8"
+    },
+    {
+      "token": "chord-D-m1-7♯5",
+      "phrase": "ディーフラットセブンス、シャープファイブ",
+      "file": "chord-D-m1-7♯5.mp3",
+      "bytes": 19796,
+      "gain": 1.3667497533501325,
+      "sha256": "d9976eba7235339ef22fc6ba427f48c13b5f1d91383635ac30c1d870016bff42"
+    },
+    {
+      "token": "chord-D-p0-7♯5",
+      "phrase": "ディーセブンス、シャープファイブ",
+      "file": "chord-D-p0-7♯5.mp3",
+      "bytes": 16452,
+      "gain": 1.3647587271116883,
+      "sha256": "2d0126de498954963a925d99bef54daaa1ff67b2f7fbf13f842321d39abb86e0"
+    },
+    {
+      "token": "chord-E-m1-7♯5",
+      "phrase": "イーフラットセブンス、シャープファイブ",
+      "file": "chord-E-m1-7♯5.mp3",
+      "bytes": 19587,
+      "gain": 1.3859394200775774,
+      "sha256": "76b72c893dadaf5cb7f8a707c8f42d117902011d24720784805dd1e71c554126"
+    },
+    {
+      "token": "chord-E-p0-7♯5",
+      "phrase": "イーセブンス、シャープファイブ",
+      "file": "chord-E-p0-7♯5.mp3",
+      "bytes": 16452,
+      "gain": 1.3870207731267816,
+      "sha256": "aa2bc9af1fcf862c5f4158a6c78140a2d9b9db7ebe20334943312bde53f59d19"
+    },
+    {
+      "token": "chord-F-p0-7♯5",
+      "phrase": "エフセブンス、シャープファイブ",
+      "file": "chord-F-p0-7♯5.mp3",
+      "bytes": 16243,
+      "gain": 1.3217615664289262,
+      "sha256": "5d647a307acff1417e3443ba956c8ca86d8b2b88887d8665ae323c45bf58c0b7"
+    },
+    {
+      "token": "chord-F-p1-7♯5",
+      "phrase": "エフシャープセブンス、シャープファイブ",
+      "file": "chord-F-p1-7♯5.mp3",
+      "bytes": 18751,
+      "gain": 1.3227746920470986,
+      "sha256": "e93bcf6983a1b3941ab3dd0f8cb1fe49c3d46246ed3fed161e1eee332c0f5a09"
+    },
+    {
+      "token": "chord-G-p0-7♯5",
+      "phrase": "ジーセブンス、シャープファイブ",
+      "file": "chord-G-p0-7♯5.mp3",
+      "bytes": 16661,
+      "gain": 1.4432199493446227,
+      "sha256": "cdf297ee6139fa4aa7f6844aa5d6ccc9dbebb3c520814fae291168308e867ca2"
+    },
+    {
+      "token": "chord-A-m1-7♯5",
+      "phrase": "エーフラットセブンス、シャープファイブ",
+      "file": "chord-A-m1-7♯5.mp3",
+      "bytes": 19587,
+      "gain": 1.282831963961715,
+      "sha256": "c2860cb124dbe0a4ae33da28eb94042047325457863dc70d51b26d80fa51df1b"
+    },
+    {
+      "token": "chord-A-p0-7♯5",
+      "phrase": "エーセブンス、シャープファイブ",
+      "file": "chord-A-p0-7♯5.mp3",
+      "bytes": 16243,
+      "gain": 1.2460941822754872,
+      "sha256": "152da3b8aefb12cf8a17ba3375b4b5063026353ce44bfdf25db16868fc980d63"
+    },
+    {
+      "token": "chord-B-m1-7♯5",
+      "phrase": "ビーフラットセブンス、シャープファイブ",
+      "file": "chord-B-m1-7♯5.mp3",
+      "bytes": 19796,
+      "gain": 1.2991390164853134,
+      "sha256": "4a2f4f6fc7e7dc268a2e6436de60bd6a020ad969ae25c132a50f70e8270070c0"
+    },
+    {
+      "token": "chord-B-p0-7♯5",
+      "phrase": "ビーセブンス、シャープファイブ",
+      "file": "chord-B-p0-7♯5.mp3",
+      "bytes": 16661,
+      "gain": 1.3645841028222472,
+      "sha256": "c79d30afb754d3629358f3e8f16b73ad552204e1bbc1fff7866be5d47caf3eb4"
+    },
+    {
+      "token": "quality-maj7♯5",
+      "phrase": "メジャーセブンス、シャープファイブ",
+      "file": "quality-maj7♯5.mp3",
+      "bytes": 17497,
+      "gain": 1.1114498212052293,
+      "sha256": "e6470df6d48b22f1662a2a3475f3cef666ed41eec7504700c7ca300143730aa0"
+    },
+    {
+      "token": "chord-C-p0-maj7♯5",
+      "phrase": "シーメジャーセブンス、シャープファイブ",
+      "file": "chord-C-p0-maj7♯5.mp3",
+      "bytes": 19796,
+      "gain": 1.3557190803478396,
+      "sha256": "af32850737d01130efc970133ec71eaabff18fc2583dec61774569e430c06409"
+    },
+    {
+      "token": "chord-D-m1-maj7♯5",
+      "phrase": "ディーフラットメジャーセブンス、シャープファイブ",
+      "file": "chord-D-m1-maj7♯5.mp3",
+      "bytes": 22303,
+      "gain": 1.2409816307356183,
+      "sha256": "a325f89abaa320c9dff550ad60f9a6e0bdfa58c2ceed60ab6c19e6ead33d0806"
+    },
+    {
+      "token": "chord-D-p0-maj7♯5",
+      "phrase": "ディーメジャーセブンス、シャープファイブ",
+      "file": "chord-D-p0-maj7♯5.mp3",
+      "bytes": 18960,
+      "gain": 1.3601738195220823,
+      "sha256": "3f4b5f0438de7452b7e8ecf6b553c8030bc00a01049863e1289772436bd1f3eb"
+    },
+    {
+      "token": "chord-E-m1-maj7♯5",
+      "phrase": "イーフラットメジャーセブンス、シャープファイブ",
+      "file": "chord-E-m1-maj7♯5.mp3",
+      "bytes": 22303,
+      "gain": 1.2594953775206306,
+      "sha256": "fc8f873a05cd425d2e2d658ef35378600bd4d0969e8601d836842c7d9fea779d"
+    },
+    {
+      "token": "chord-E-p0-maj7♯5",
+      "phrase": "イーメジャーセブンス、シャープファイブ",
+      "file": "chord-E-p0-maj7♯5.mp3",
+      "bytes": 18960,
+      "gain": 1.4049829381319374,
+      "sha256": "f2fc40ef5127b7a08b3d1490e937cc4ae5d34584a184729c0422e1e83bfb9bbd"
+    },
+    {
+      "token": "chord-F-p0-maj7♯5",
+      "phrase": "エフメジャーセブンス、シャープファイブ",
+      "file": "chord-F-p0-maj7♯5.mp3",
+      "bytes": 19169,
+      "gain": 1.2341905135402056,
+      "sha256": "6e88f15689d2e7cb62c888e590338154ddf721528563b5bf67488f0f9232e634"
+    },
+    {
+      "token": "chord-F-p1-maj7♯5",
+      "phrase": "エフシャープメジャーセブンス、シャープファイブ",
+      "file": "chord-F-p1-maj7♯5.mp3",
+      "bytes": 21676,
+      "gain": 1.3166756352018747,
+      "sha256": "7184cdded0ea74e16d9f2ff100438ffbaa47b1234cdf4778250fd6f351ba57fd"
+    },
+    {
+      "token": "chord-G-p0-maj7♯5",
+      "phrase": "ジーメジャーセブンス、シャープファイブ",
+      "file": "chord-G-p0-maj7♯5.mp3",
+      "bytes": 19169,
+      "gain": 1.303642347015261,
+      "sha256": "c37798b222add8bf52166c67961a8fee050ad50fc4355a5228fee3628a130519"
+    },
+    {
+      "token": "chord-A-m1-maj7♯5",
+      "phrase": "エーフラットメジャーセブンス、シャープファイブ",
+      "file": "chord-A-m1-maj7♯5.mp3",
+      "bytes": 22303,
+      "gain": 1.184661648088541,
+      "sha256": "4c918444400d5321b653b399a768e0b3b630b2c5322ee485f98e206e2ed31335"
+    },
+    {
+      "token": "chord-A-p0-maj7♯5",
+      "phrase": "エーメジャーセブンス、シャープファイブ",
+      "file": "chord-A-p0-maj7♯5.mp3",
+      "bytes": 18960,
+      "gain": 1.3160200500543149,
+      "sha256": "df37e64c35a22d69d87c14094974407736649a0198055b835e4c822368957b9f"
+    },
+    {
+      "token": "chord-B-m1-maj7♯5",
+      "phrase": "ビーフラットメジャーセブンス、シャープファイブ",
+      "file": "chord-B-m1-maj7♯5.mp3",
+      "bytes": 22303,
+      "gain": 1.2835719684369795,
+      "sha256": "3157f92feec2b97d7c839d5225693804c02858d02507944699fcc5bdac07c5b8"
+    },
+    {
+      "token": "chord-B-p0-maj7♯5",
+      "phrase": "ビーメジャーセブンス、シャープファイブ",
+      "file": "chord-B-p0-maj7♯5.mp3",
+      "bytes": 18960,
+      "gain": 1.2712767482151532,
+      "sha256": "a9d01c137511ffefeaffd4e48944e333abcd6e61ad3ca3bdf72c6f79d27e05b0"
+    },
+    {
+      "token": "quality-6-9",
+      "phrase": "シックスナイン",
+      "file": "quality-6-9.mp3",
+      "bytes": 9765,
+      "gain": 1.3137545259670276,
+      "sha256": "4edef46a5cd6b59fcfdfc4723bd147a33ec53cf6ff3cc60bdaf625b3d14b0b71"
+    },
+    {
+      "token": "chord-C-p0-6-9",
+      "phrase": "シーシックスナイン",
+      "file": "chord-C-p0-6-9.mp3",
+      "bytes": 11227,
+      "gain": 1.3727489783353615,
+      "sha256": "33960b4f68f5f0d9765d62ca36ef30cba13761993f4e1860525c3ca3c00e85f9"
+    },
+    {
+      "token": "chord-D-m1-6-9",
+      "phrase": "ディーフラットシックスナイン",
+      "file": "chord-D-m1-6-9.mp3",
+      "bytes": 14362,
+      "gain": 1.3638477820026893,
+      "sha256": "d6097bd13534365dde39183ae61f22947d62d3d254947fabfa38a02abbafb828"
+    },
+    {
+      "token": "chord-D-p0-6-9",
+      "phrase": "ディーシックスナイン",
+      "file": "chord-D-p0-6-9.mp3",
+      "bytes": 10809,
+      "gain": 1.2883162763816967,
+      "sha256": "c409a59323e46418ff31e1f2fb8b749f0c3cbb73c3b196434feb478dacb0e126"
+    },
+    {
+      "token": "chord-E-m1-6-9",
+      "phrase": "イーフラットシックスナイン",
+      "file": "chord-E-m1-6-9.mp3",
+      "bytes": 14362,
+      "gain": 1.3842642487927312,
+      "sha256": "e8c75c99fa8c3d04d8d3412ef141986ffe1d7e2b8bc7bf0e234321c5a302989e"
+    },
+    {
+      "token": "chord-E-p0-6-9",
+      "phrase": "イーシックスナイン",
+      "file": "chord-E-p0-6-9.mp3",
+      "bytes": 10809,
+      "gain": 1.4956802170641061,
+      "sha256": "cc2775b4ddddd71a65dcdfc5b9ab7cf802f9c84ec0b609c64331d7b9a5e68ca0"
+    },
+    {
+      "token": "chord-F-p0-6-9",
+      "phrase": "エフシックスナイン",
+      "file": "chord-F-p0-6-9.mp3",
+      "bytes": 10601,
+      "gain": 1.2369851135702028,
+      "sha256": "dc63bf06a087957c29c40e00378a71a96be9a6af630de2659c23ab2e6624f429"
+    },
+    {
+      "token": "chord-F-p1-6-9",
+      "phrase": "エフシャープシックスナイン",
+      "file": "chord-F-p1-6-9.mp3",
+      "bytes": 13108,
+      "gain": 1.282121559289609,
+      "sha256": "3c3bde4e742a732f0a4b4fb8677e27b723ee062766431c6e2ad52d1258028d71"
+    },
+    {
+      "token": "chord-G-p0-6-9",
+      "phrase": "ジーシックスナイン",
+      "file": "chord-G-p0-6-9.mp3",
+      "bytes": 10809,
+      "gain": 1.3497141781641877,
+      "sha256": "c45ca034ad3d51a7abd151ed6157045be409bd9d57f360023286945dc8ca45b4"
+    },
+    {
+      "token": "chord-A-m1-6-9",
+      "phrase": "エーフラットシックスナイン",
+      "file": "chord-A-m1-6-9.mp3",
+      "bytes": 14153,
+      "gain": 1.2878212551493293,
+      "sha256": "33a800df18167bbd1813ecb9791656cd748263f1695ac0a474153e14b53becae"
+    },
+    {
+      "token": "chord-A-p0-6-9",
+      "phrase": "エーシックスナイン",
+      "file": "chord-A-p0-6-9.mp3",
+      "bytes": 10809,
+      "gain": 1.1521439272826128,
+      "sha256": "9f715b97a645232585e2bbb3e9bdd388008cba9ae47ad75f54fe06d9d612e436"
+    },
+    {
+      "token": "chord-B-m1-6-9",
+      "phrase": "ビーフラットシックスナイン",
+      "file": "chord-B-m1-6-9.mp3",
+      "bytes": 14153,
+      "gain": 1.195592250624347,
+      "sha256": "37288e3dd39e2108e23f6c8794658872535e4dbed6c5dd7c31c78a767d27242f"
+    },
+    {
+      "token": "chord-B-p0-6-9",
+      "phrase": "ビーシックスナイン",
+      "file": "chord-B-p0-6-9.mp3",
+      "bytes": 10809,
+      "gain": 1.3123985196920767,
+      "sha256": "3bf654f8084a552c5d0dfe28e45a4febdd848fe83f1157adc1cef428fe95e5a7"
+    },
+    {
+      "token": "quality-m(add9)",
+      "phrase": "マイナーアドナイン",
+      "file": "quality-m(add9).mp3",
+      "bytes": 11018,
+      "gain": 1.108579495417853,
+      "sha256": "2eab281a3b21d36d537f3493e727e1e7d42773ec87ca189876ba3ff9f532b2c3"
+    },
+    {
+      "token": "chord-C-p0-m(add9)",
+      "phrase": "シーマイナーアドナイン",
+      "file": "chord-C-p0-m(add9).mp3",
+      "bytes": 13108,
+      "gain": 1.1932656693721377,
+      "sha256": "f87fe4e00815acdc840b280e2d520e293a51db64ca53c908c817411a851ce8c6"
+    },
+    {
+      "token": "chord-D-m1-m(add9)",
+      "phrase": "ディーフラットマイナーアドナイン",
+      "file": "chord-D-m1-m(add9).mp3",
+      "bytes": 15616,
+      "gain": 1.231227214159181,
+      "sha256": "39eeba4134c0ee6d6efad290492cd5eae808c0a78c6d21beab39fad835e4608a"
+    },
+    {
+      "token": "chord-D-p0-m(add9)",
+      "phrase": "ディーマイナーアドナイン",
+      "file": "chord-D-p0-m(add9).mp3",
+      "bytes": 12272,
+      "gain": 1.2777463747753601,
+      "sha256": "90fd502fb5cd7f5ba8147b36780974d442577b24c6b0a1e8852cb058e5aeca77"
+    },
+    {
+      "token": "chord-E-m1-m(add9)",
+      "phrase": "イーフラットマイナーアドナイン",
+      "file": "chord-E-m1-m(add9).mp3",
+      "bytes": 15616,
+      "gain": 1.2437976254793428,
+      "sha256": "b9cadaec7dd6d68ba3fc30794bbeeb573c679a107da48a592bfc0fab201189df"
+    },
+    {
+      "token": "chord-E-p0-m(add9)",
+      "phrase": "イーマイナーアドナイン",
+      "file": "chord-E-p0-m(add9).mp3",
+      "bytes": 12063,
+      "gain": 1.2867668933928067,
+      "sha256": "887a8337cdab9087859f64f152357cc8d0c059649707134e1932ad56b46d6a1e"
+    },
+    {
+      "token": "chord-F-p0-m(add9)",
+      "phrase": "エフマイナーアドナイン",
+      "file": "chord-F-p0-m(add9).mp3",
+      "bytes": 12481,
+      "gain": 1.0816328712178425,
+      "sha256": "271bfb87e7e66246fef7fb2e7c3d27fed4c021ae7ea6f0b24122ffcebb1ddfe2"
+    },
+    {
+      "token": "chord-F-p1-m(add9)",
+      "phrase": "エフシャープマイナーアドナイン",
+      "file": "chord-F-p1-m(add9).mp3",
+      "bytes": 14989,
+      "gain": 1.2865177644500634,
+      "sha256": "fb6d97750602434f4fc0f1756fa33d83163da2a6daaf64d4e7c2b2312b197555"
+    },
+    {
+      "token": "chord-G-p0-m(add9)",
+      "phrase": "ジーマイナーアドナイン",
+      "file": "chord-G-p0-m(add9).mp3",
+      "bytes": 12481,
+      "gain": 1.1799579505002675,
+      "sha256": "42f986d20d068f93664e170da6bed16cb2d8ba682b5ab12257f1638beb49d196"
+    },
+    {
+      "token": "chord-A-m1-m(add9)",
+      "phrase": "エーフラットマイナーアドナイン",
+      "file": "chord-A-m1-m(add9).mp3",
+      "bytes": 15407,
+      "gain": 1.183403558524114,
+      "sha256": "6af68d89603598b5a520c9ae78ade671254d61ea8a63243124ee8083d1d81d27"
+    },
+    {
+      "token": "chord-A-p0-m(add9)",
+      "phrase": "エーマイナーアドナイン",
+      "file": "chord-A-p0-m(add9).mp3",
+      "bytes": 12063,
+      "gain": 1.2402329044810696,
+      "sha256": "5ea66df3569ace80a89a46fba5cfe162d669d10d8d122735d677a633677d35ae"
+    },
+    {
+      "token": "chord-B-m1-m(add9)",
+      "phrase": "ビーフラットマイナーアドナイン",
+      "file": "chord-B-m1-m(add9).mp3",
+      "bytes": 15616,
+      "gain": 1.1694999289374308,
+      "sha256": "5280a9b1fbab852c0db852263989c10e0048354d0325cb0af163e05d1c4a28e3"
+    },
+    {
+      "token": "chord-B-p0-m(add9)",
+      "phrase": "ビーマイナーアドナイン",
+      "file": "chord-B-p0-m(add9).mp3",
+      "bytes": 12481,
+      "gain": 1.1999370854058171,
+      "sha256": "2586d7756f06c1987fd29b961ea3059c5672a1836438fb0b28194365af3c853f"
+    },
+    {
+      "token": "quality-7♭9",
+      "phrase": "セブンス、フラットナイン",
+      "file": "quality-7♭9.mp3",
+      "bytes": 16034,
+      "gain": 1.1570897167901513,
+      "sha256": "d8923be5ae4d3e51c0642581f18aabb5e3a57a245f58de18a1d2503679a56e7f"
+    },
+    {
+      "token": "chord-C-p0-7♭9",
+      "phrase": "シーセブンス、フラットナイン",
+      "file": "chord-C-p0-7♭9.mp3",
+      "bytes": 17915,
+      "gain": 1.1652393324154517,
+      "sha256": "697b64682139035bd629acd8c1e9211485222105389a8519cbbf0636f2eb8bcb"
+    },
+    {
+      "token": "chord-D-m1-7♭9",
+      "phrase": "ディーフラットセブンス、フラットナイン",
+      "file": "chord-D-m1-7♭9.mp3",
+      "bytes": 20423,
+      "gain": 1.2282311269398796,
+      "sha256": "faf79e66eb83b9ef1b648563a1c06141b1084335c06c39450b8ac64eb8718dc9"
+    },
+    {
+      "token": "chord-D-p0-7♭9",
+      "phrase": "ディーセブンス、フラットナイン",
+      "file": "chord-D-p0-7♭9.mp3",
+      "bytes": 17288,
+      "gain": 1.1884661481552856,
+      "sha256": "8a98968e165ebe79067ce5deed226672cfb0292e8bd615895bdb5bcd8b1bb74f"
+    },
+    {
+      "token": "chord-E-m1-7♭9",
+      "phrase": "イーフラットセブンス、フラットナイン",
+      "file": "chord-E-m1-7♭9.mp3",
+      "bytes": 20423,
+      "gain": 1.2367289454137167,
+      "sha256": "27a97b6e4c5da8e38ecc9d5aa37455fe2b7f9478332f0a5b4e7d7b507b76eda2"
+    },
+    {
+      "token": "chord-E-p0-7♭9",
+      "phrase": "イーセブンス、フラットナイン",
+      "file": "chord-E-p0-7♭9.mp3",
+      "bytes": 17288,
+      "gain": 1.2065248468818723,
+      "sha256": "6a2f2230c55b1461a0368852add3b7797270c822a55097ef27eab1baa46e5aac"
+    },
+    {
+      "token": "chord-F-p0-7♭9",
+      "phrase": "エフセブンス、フラットナイン",
+      "file": "chord-F-p0-7♭9.mp3",
+      "bytes": 17079,
+      "gain": 1.1700391479264944,
+      "sha256": "c66bb59a4b6ba1ce1a9c2a8b524e018c52e9c55a0b929ffa0f58ed8b23f0f9f3"
+    },
+    {
+      "token": "chord-F-p1-7♭9",
+      "phrase": "エフシャープセブンス、フラットナイン",
+      "file": "chord-F-p1-7♭9.mp3",
+      "bytes": 19587,
+      "gain": 1.1906297854598058,
+      "sha256": "8fcf3832fe2ef638eac17668a5737a20e32a1fe903ab0e5c56b4cf7704f67ab2"
+    },
+    {
+      "token": "chord-G-p0-7♭9",
+      "phrase": "ジーセブンス、フラットナイン",
+      "file": "chord-G-p0-7♭9.mp3",
+      "bytes": 17497,
+      "gain": 1.240349428999374,
+      "sha256": "721e52578899d7c30c6cf813a83f243ebc5282046da4932d4df6d16bae21499d"
+    },
+    {
+      "token": "chord-A-m1-7♭9",
+      "phrase": "エーフラットセブンス、フラットナイン",
+      "file": "chord-A-m1-7♭9.mp3",
+      "bytes": 20423,
+      "gain": 1.175855150767277,
+      "sha256": "63af03c6fac9028badae79b7437052497c65d321cc6487bb99d98cf6664e4456"
+    },
+    {
+      "token": "chord-A-p0-7♭9",
+      "phrase": "エーセブンス、フラットナイン",
+      "file": "chord-A-p0-7♭9.mp3",
+      "bytes": 17079,
+      "gain": 1.1370056626013338,
+      "sha256": "b7b0f8f33a0f46aaa9775b9a1b01cc3a5f11eecdba2b7cc33f30a1485485f79f"
+    },
+    {
+      "token": "chord-B-m1-7♭9",
+      "phrase": "ビーフラットセブンス、フラットナイン",
+      "file": "chord-B-m1-7♭9.mp3",
+      "bytes": 20423,
+      "gain": 1.1832641259570853,
+      "sha256": "f6f5b4fb1e3378382b7f388e9bab142f8371889d3e053dc96c993af368fa5473"
+    },
+    {
+      "token": "chord-B-p0-7♭9",
+      "phrase": "ビーセブンス、フラットナイン",
+      "file": "chord-B-p0-7♭9.mp3",
+      "bytes": 17497,
+      "gain": 1.1851279150010259,
+      "sha256": "475c39cdb23d235cb00cbfef52040065dd9035afaab5b0f417f40fded9aa4e5c"
+    },
+    {
+      "token": "quality-7♯9",
+      "phrase": "セブンス、シャープナイン",
+      "file": "quality-7♯9.mp3",
+      "bytes": 15407,
+      "gain": 1.277156007707446,
+      "sha256": "b5dae483848960da67cf65202abbc468a4fc4d5f44669e91006a32f56d6d5b63"
+    },
+    {
+      "token": "chord-C-p0-7♯9",
+      "phrase": "シーセブンス、シャープナイン",
+      "file": "chord-C-p0-7♯9.mp3",
+      "bytes": 17288,
+      "gain": 1.2891410354631962,
+      "sha256": "98c69acc8cce9f0addc9fd4daf05e2420f75a2af282e7dc6ce802ca29cc7dcfe"
+    },
+    {
+      "token": "chord-D-m1-7♯9",
+      "phrase": "ディーフラットセブンス、シャープナイン",
+      "file": "chord-D-m1-7♯9.mp3",
+      "bytes": 20005,
+      "gain": 1.2979353318621578,
+      "sha256": "d564328c7f64a0bc30d85f5db79aac033ba055c81079b6d3dcae4e2a9118b2bf"
+    },
+    {
+      "token": "chord-D-p0-7♯9",
+      "phrase": "ディーセブンス、シャープナイン",
+      "file": "chord-D-p0-7♯9.mp3",
+      "bytes": 16661,
+      "gain": 1.3363999814751462,
+      "sha256": "65bfb9392410ee535d1df02b1ab23cb8656082e71e2071a9976826b448ceb904"
+    },
+    {
+      "token": "chord-E-m1-7♯9",
+      "phrase": "イーフラットセブンス、シャープナイン",
+      "file": "chord-E-m1-7♯9.mp3",
+      "bytes": 19796,
+      "gain": 1.314160780368807,
+      "sha256": "04e3a190e02b2013482d0f05cc43784bdac6b46fca077509a800aa5b66ef04c2"
+    },
+    {
+      "token": "chord-E-p0-7♯9",
+      "phrase": "イーセブンス、シャープナイン",
+      "file": "chord-E-p0-7♯9.mp3",
+      "bytes": 16661,
+      "gain": 1.339732900578312,
+      "sha256": "607adb1e131eefe50d2c17d7fd0c1e27b3d1e2e7c2da7a9b471c3047b66b33eb"
+    },
+    {
+      "token": "chord-F-p0-7♯9",
+      "phrase": "エフセブンス、シャープナイン",
+      "file": "chord-F-p0-7♯9.mp3",
+      "bytes": 16243,
+      "gain": 1.2952125751352643,
+      "sha256": "2cdbeeca3591df4ac7fdb68d8a79b9392347dfa3563adb4d3bc1d9b778d4335a"
+    },
+    {
+      "token": "chord-F-p1-7♯9",
+      "phrase": "エフシャープセブンス、シャープナイン",
+      "file": "chord-F-p1-7♯9.mp3",
+      "bytes": 18960,
+      "gain": 1.301142407393278,
+      "sha256": "4713bce9e9742cba9c4f24302e25336bdedf563579fba6d7029f79022cc42f14"
+    },
+    {
+      "token": "chord-G-p0-7♯9",
+      "phrase": "ジーセブンス、シャープナイン",
+      "file": "chord-G-p0-7♯9.mp3",
+      "bytes": 16661,
+      "gain": 1.3916724129727183,
+      "sha256": "41a9944fba0dd5ecd04ce92d1e4f88d234d81f4e94b9a42771d59d6138922a25"
+    },
+    {
+      "token": "chord-A-m1-7♯9",
+      "phrase": "エーフラットセブンス、シャープナイン",
+      "file": "chord-A-m1-7♯9.mp3",
+      "bytes": 19796,
+      "gain": 1.24253350673711,
+      "sha256": "89574d69773ecdb4426e68121055ed632fa16d253fbeb2d8e7390ecd0bd8eeac"
+    },
+    {
+      "token": "chord-A-p0-7♯9",
+      "phrase": "エーセブンス、シャープナイン",
+      "file": "chord-A-p0-7♯9.mp3",
+      "bytes": 16452,
+      "gain": 1.2574946871610633,
+      "sha256": "717eb55009338dbabc0c76c30a91d004cf9bd9189c7b5b586b234c0d0972be1c"
+    },
+    {
+      "token": "chord-B-m1-7♯9",
+      "phrase": "ビーフラットセブンス、シャープナイン",
+      "file": "chord-B-m1-7♯9.mp3",
+      "bytes": 20005,
+      "gain": 1.2959407754052328,
+      "sha256": "0db0763b469f8ebca73ea91dfcd6e72ea65d8ddfb207da676b28b4575e6ff6ea"
+    },
+    {
+      "token": "chord-B-p0-7♯9",
+      "phrase": "ビーセブンス、シャープナイン",
+      "file": "chord-B-p0-7♯9.mp3",
+      "bytes": 16661,
+      "gain": 1.322040000927968,
+      "sha256": "358b24e82c98de33a5fc5d0759bec25c66f1a3db81448bf0d9366df0238f42a9"
+    },
+    {
+      "token": "quality-maj7(♯11)",
+      "phrase": "メジャーセブンス、シャープイレブン",
+      "file": "quality-maj7(♯11).mp3",
+      "bytes": 18542,
+      "gain": 1.1547714981734811,
+      "sha256": "deab15aaff670bf3eab2bef240e09285887e83d72b0c22465149c593da25631c"
+    },
+    {
+      "token": "chord-C-p0-maj7(♯11)",
+      "phrase": "シーメジャーセブンス、シャープイレブン",
+      "file": "chord-C-p0-maj7(♯11).mp3",
+      "bytes": 20632,
+      "gain": 1.418049297955934,
+      "sha256": "0dc98fe8f45993138db6c296ecb5f1ea99827a9ae2bd036dda4379514ebfd3ce"
+    },
+    {
+      "token": "chord-D-m1-maj7(♯11)",
+      "phrase": "ディーフラットメジャーセブンス、シャープイレブン",
+      "file": "chord-D-m1-maj7(♯11).mp3",
+      "bytes": 23348,
+      "gain": 1.3143199640166565,
+      "sha256": "d3bed0ea2f33f06b562d2681f2e6a967c9faed7c21dcf53a31426c18dd00c97b"
+    },
+    {
+      "token": "chord-D-p0-maj7(♯11)",
+      "phrase": "ディーメジャーセブンス、シャープイレブン",
+      "file": "chord-D-p0-maj7(♯11).mp3",
+      "bytes": 19796,
+      "gain": 1.4398269345019596,
+      "sha256": "477b07cc7d63952934ead6d57504f1cb3704513071d403e27c1c749200e67375"
+    },
+    {
+      "token": "chord-E-m1-maj7(♯11)",
+      "phrase": "イーフラットメジャーセブンス、シャープイレブン",
+      "file": "chord-E-m1-maj7(♯11).mp3",
+      "bytes": 23348,
+      "gain": 1.3286146043433522,
+      "sha256": "b0843ed2170200644d96a10ca84e0a56a3d2d5b151e007b9103a77f248545a5a"
+    },
+    {
+      "token": "chord-E-p0-maj7(♯11)",
+      "phrase": "イーメジャーセブンス、シャープイレブン",
+      "file": "chord-E-p0-maj7(♯11).mp3",
+      "bytes": 19796,
+      "gain": 1.4849428600461516,
+      "sha256": "0a90b07311ead139d4f2dc3be10f681fe5edb97b4064f584c60881c784819ffe"
+    },
+    {
+      "token": "chord-F-p0-maj7(♯11)",
+      "phrase": "エフメジャーセブンス、シャープイレブン",
+      "file": "chord-F-p0-maj7(♯11).mp3",
+      "bytes": 20214,
+      "gain": 1.2803840080999997,
+      "sha256": "07c7347c6f0e063a308b398b38322504f6afd763f575b298bac4da7cbd5d438a"
+    },
+    {
+      "token": "chord-F-p1-maj7(♯11)",
+      "phrase": "エフシャープメジャーセブンス、シャープイレブン",
+      "file": "chord-F-p1-maj7(♯11).mp3",
+      "bytes": 22512,
+      "gain": 1.3869568516235096,
+      "sha256": "56994ed4aab1e6a306cc33117fb6bf9523904ab5ead1a9cb7666be7363d66d33"
+    },
+    {
+      "token": "chord-G-p0-maj7(♯11)",
+      "phrase": "ジーメジャーセブンス、シャープイレブン",
+      "file": "chord-G-p0-maj7(♯11).mp3",
+      "bytes": 20214,
+      "gain": 1.3604682587347074,
+      "sha256": "58985810c7101f4480fe6e9624893a7495558272ee949f5def0e1084b9a7bbd5"
+    },
+    {
+      "token": "chord-A-m1-maj7(♯11)",
+      "phrase": "エーフラットメジャーセブンス、シャープイレブン",
+      "file": "chord-A-m1-maj7(♯11).mp3",
+      "bytes": 23139,
+      "gain": 1.2516341250096525,
+      "sha256": "09c6a1cf70d972c7c906056bc881cbed7d528cd99b15abb1e144b5242e003185"
+    },
+    {
+      "token": "chord-A-p0-maj7(♯11)",
+      "phrase": "エーメジャーセブンス、シャープイレブン",
+      "file": "chord-A-p0-maj7(♯11).mp3",
+      "bytes": 19796,
+      "gain": 1.3980811355220932,
+      "sha256": "a593b463c1785fa236445992db974b89e9bbc4f2b5ffa85eac8881d8260ba3f9"
+    },
+    {
+      "token": "chord-B-m1-maj7(♯11)",
+      "phrase": "ビーフラットメジャーセブンス、シャープイレブン",
+      "file": "chord-B-m1-maj7(♯11).mp3",
+      "bytes": 23348,
+      "gain": 1.3399479443454603,
+      "sha256": "61b9bbc01adb811e6f270fb980b86bc5a9de48dddade804ea19744e684822b4f"
+    },
+    {
+      "token": "chord-B-p0-maj7(♯11)",
+      "phrase": "ビーメジャーセブンス、シャープイレブン",
+      "file": "chord-B-p0-maj7(♯11).mp3",
+      "bytes": 20005,
+      "gain": 1.3518077675361575,
+      "sha256": "2706c6323a8d614f0026c69be956ba1d9d1506c7a13d04ea587da5bc6475688a"
+    },
+    {
+      "token": "quality-m11",
+      "phrase": "マイナーイレブンス",
+      "file": "quality-m11.mp3",
+      "bytes": 11018,
+      "gain": 1.0924051812348559,
+      "sha256": "8520eb04d5433c47de9c32dc18583a412bff5c7008cd4b53f86b73285bbd3bb3"
+    },
+    {
+      "token": "chord-C-p0-m11",
+      "phrase": "シーマイナーイレブンス",
+      "file": "chord-C-p0-m11.mp3",
+      "bytes": 12899,
+      "gain": 1.1262839399463365,
+      "sha256": "80f2bc5e0d245f8c3c8c1cb31ae665a04238b185173d39c96599e4c3b210a924"
+    },
+    {
+      "token": "chord-D-m1-m11",
+      "phrase": "ディーフラットマイナーイレブンス",
+      "file": "chord-D-m1-m11.mp3",
+      "bytes": 15616,
+      "gain": 1.0905669727033491,
+      "sha256": "685422b301ab4a1cccf0b99a99aacd22e51d76b3c07bad76b6c76a8bd1b3a30f"
+    },
+    {
+      "token": "chord-D-p0-m11",
+      "phrase": "ディーマイナーイレブンス",
+      "file": "chord-D-p0-m11.mp3",
+      "bytes": 12272,
+      "gain": 1.1696226019879334,
+      "sha256": "9d6cbec7cfffd2021d4b2f7999b7338f0237518e061231c6c4eabe272081bdce"
+    },
+    {
+      "token": "chord-E-m1-m11",
+      "phrase": "イーフラットマイナーイレブンス",
+      "file": "chord-E-m1-m11.mp3",
+      "bytes": 15616,
+      "gain": 1.1043968240685398,
+      "sha256": "95a5d4bb656c4727d52f490863cc3576a75fe7e77eafc9fad7b7e1c7c9cd7a28"
+    },
+    {
+      "token": "chord-E-p0-m11",
+      "phrase": "イーマイナーイレブンス",
+      "file": "chord-E-p0-m11.mp3",
+      "bytes": 12063,
+      "gain": 1.1631748026923687,
+      "sha256": "4f31148dcf951f7e2b9d002e09f37752cac54bee34c4e466b8cc4a2ae39771fe"
+    },
+    {
+      "token": "chord-F-p0-m11",
+      "phrase": "エフマイナーイレブンス",
+      "file": "chord-F-p0-m11.mp3",
+      "bytes": 12690,
+      "gain": 1.1328086054630444,
+      "sha256": "8688edbb06f43ea1e240988f789c14284ea848cca1701904ecf4ca38066c13ca"
+    },
+    {
+      "token": "chord-F-p1-m11",
+      "phrase": "エフシャープマイナーイレブンス",
+      "file": "chord-F-p1-m11.mp3",
+      "bytes": 14989,
+      "gain": 1.2536996614143632,
+      "sha256": "b55733e4810fedfdd3e78af4fcfb908a8fd24a6fdf0e1844346a6a30d9082de6"
+    },
+    {
+      "token": "chord-G-p0-m11",
+      "phrase": "ジーマイナーイレブンス",
+      "file": "chord-G-p0-m11.mp3",
+      "bytes": 12481,
+      "gain": 1.2208995686770963,
+      "sha256": "54e7ca372fefe29f611211c1a5c3186cbe97f6c4f9f9ef87eef8aae90ac2880e"
+    },
+    {
+      "token": "chord-A-m1-m11",
+      "phrase": "エーフラットマイナーイレブンス",
+      "file": "chord-A-m1-m11.mp3",
+      "bytes": 15407,
+      "gain": 1.051978856936243,
+      "sha256": "d9ab338b2e152b00182af80deabcaf922b4aa3a5b154b5dc58a4144ae9942b20"
+    },
+    {
+      "token": "chord-A-p0-m11",
+      "phrase": "エーマイナーイレブンス",
+      "file": "chord-A-p0-m11.mp3",
+      "bytes": 12063,
+      "gain": 1.102470328490649,
+      "sha256": "9468e2d282bea4a080fe78989a431f0d3ab6189322d9c669d990e8ffe5309cab"
+    },
+    {
+      "token": "chord-B-m1-m11",
+      "phrase": "ビーフラットマイナーイレブンス",
+      "file": "chord-B-m1-m11.mp3",
+      "bytes": 15616,
+      "gain": 1.0815232047621501,
+      "sha256": "054731a46e9a1e3a5bcb8455707b6365c19b9a328005e6c8f72cb590de665371"
+    },
+    {
+      "token": "chord-B-p0-m11",
+      "phrase": "ビーマイナーイレブンス",
+      "file": "chord-B-p0-m11.mp3",
+      "bytes": 12272,
+      "gain": 1.158483809171758,
+      "sha256": "51dc0259fef081856ced5810efc8de2d6f02638d131712d586db0ec819a2fc84"
+    },
+    {
+      "token": "quality-m13",
+      "phrase": "マイナーサーティーンス",
+      "file": "quality-m13.mp3",
+      "bytes": 12063,
+      "gain": 1.1447550266525521,
+      "sha256": "3adea706e80a17b524a2b6101c7e795aeeb4fe81489a15f7e0dcaa6743414906"
+    },
+    {
+      "token": "chord-C-p0-m13",
+      "phrase": "シーマイナーサーティーンス",
+      "file": "chord-C-p0-m13.mp3",
+      "bytes": 14153,
+      "gain": 1.2828512985653258,
+      "sha256": "799789d69d2898c55a41743d1696f1e95906a6e0ea2ce8fdb7f3e5af6a88e442"
+    },
+    {
+      "token": "chord-D-m1-m13",
+      "phrase": "ディーフラットマイナーサーティーンス",
+      "file": "chord-D-m1-m13.mp3",
+      "bytes": 16661,
+      "gain": 1.190175063611808,
+      "sha256": "2be74d8cfa9aade8b84ec10a419012434fad6ad0778da6031201f0232a0609e0"
+    },
+    {
+      "token": "chord-D-p0-m13",
+      "phrase": "ディーマイナーサーティーンス",
+      "file": "chord-D-p0-m13.mp3",
+      "bytes": 13317,
+      "gain": 1.2879382788808822,
+      "sha256": "508ca7ababaa4291227000db184637adfbb7047d14d918d06267129e6b909ba7"
+    },
+    {
+      "token": "chord-E-m1-m13",
+      "phrase": "イーフラットマイナーサーティーンス",
+      "file": "chord-E-m1-m13.mp3",
+      "bytes": 16661,
+      "gain": 1.1963825871581446,
+      "sha256": "7caf55232d651bfe64bdcaec9697c43ab60c75e921d04b90b8e3271d11ae605e"
+    },
+    {
+      "token": "chord-E-p0-m13",
+      "phrase": "イーマイナーサーティーンス",
+      "file": "chord-E-p0-m13.mp3",
+      "bytes": 13108,
+      "gain": 1.2873800820759032,
+      "sha256": "0ddfbb7b74599121050bd58e536c82e4316f26bcc4441d13c5d7f2f20c129298"
+    },
+    {
+      "token": "chord-F-p0-m13",
+      "phrase": "エフマイナーサーティーンス",
+      "file": "chord-F-p0-m13.mp3",
+      "bytes": 13526,
+      "gain": 1.178720215182334,
+      "sha256": "6c3559b75823ce175f5fcdc4a7c7c4d8ca6be0e36618262c1c1105b499cc322f"
+    },
+    {
+      "token": "chord-F-p1-m13",
+      "phrase": "エフシャープマイナーサーティーンス",
+      "file": "chord-F-p1-m13.mp3",
+      "bytes": 16034,
+      "gain": 1.3021464259877966,
+      "sha256": "0bcd1171c3083fd57da9950922348dea9f3749abbe36d61422f70f6cc657f401"
+    },
+    {
+      "token": "chord-G-p0-m13",
+      "phrase": "ジーマイナーサーティーンス",
+      "file": "chord-G-p0-m13.mp3",
+      "bytes": 13526,
+      "gain": 1.3149364168214281,
+      "sha256": "c4bf8a38e072e31f42a40494585c5aa1c88c1e80e9c1403ea2e530d3b2d5de9b"
+    },
+    {
+      "token": "chord-A-m1-m13",
+      "phrase": "エーフラットマイナーサーティーンス",
+      "file": "chord-A-m1-m13.mp3",
+      "bytes": 16452,
+      "gain": 1.1376240575142416,
+      "sha256": "95c1492fe0c587a9d051e6568ace446e2d2e730b230fd13c9220603a040aa117"
+    },
+    {
+      "token": "chord-A-p0-m13",
+      "phrase": "エーマイナーサーティーンス",
+      "file": "chord-A-p0-m13.mp3",
+      "bytes": 13108,
+      "gain": 1.2277713239443997,
+      "sha256": "d27531dc2b17fbd7bb712f77d2ff1ae7424cae4b41e82c09c72832e94fd80f33"
+    },
+    {
+      "token": "chord-B-m1-m13",
+      "phrase": "ビーフラットマイナーサーティーンス",
+      "file": "chord-B-m1-m13.mp3",
+      "bytes": 16661,
+      "gain": 1.1820480994785734,
+      "sha256": "25d9133d78bb46a65869bba4ccd0dffe9a1e0e962563502f9ab5ab7910a0e830"
+    },
+    {
+      "token": "chord-B-p0-m13",
+      "phrase": "ビーマイナーサーティーンス",
+      "file": "chord-B-p0-m13.mp3",
+      "bytes": 13526,
+      "gain": 1.284416667385106,
+      "sha256": "1e986bd77e066871d699b8827cf39658954a02ab53489d5cf0d0724c9868fe5f"
+    },
+    {
+      "token": "quality-maj13",
+      "phrase": "メジャーサーティーンス",
+      "file": "quality-maj13.mp3",
+      "bytes": 11436,
+      "gain": 1.0336434168609883,
+      "sha256": "2c81454620bc9b598eb4a058e18e8e0f851bbffc00bee71ed0a6709b91b3153b"
+    },
+    {
+      "token": "chord-C-p0-maj13",
+      "phrase": "シーメジャーサーティーンス",
+      "file": "chord-C-p0-maj13.mp3",
+      "bytes": 13735,
+      "gain": 1.3700277647725667,
+      "sha256": "97e971282a497720dcdc81de09b3c081095a06ab2be6cbcb9d0824c0bb5be979"
+    },
+    {
+      "token": "chord-D-m1-maj13",
+      "phrase": "ディーフラットメジャーサーティーンス",
+      "file": "chord-D-m1-maj13.mp3",
+      "bytes": 16243,
+      "gain": 1.2298416169516846,
+      "sha256": "fab33ec8a01ce0c44892853123a479a7783452f59149531d0831f94218db33a7"
+    },
+    {
+      "token": "chord-D-p0-maj13",
+      "phrase": "ディーメジャーサーティーンス",
+      "file": "chord-D-p0-maj13.mp3",
+      "bytes": 12690,
+      "gain": 1.3243017796268137,
+      "sha256": "d9a6c2547448e23c72fd2c511a08189e66b0cd0c5ee810bbd76fea21a37c1f0b"
+    },
+    {
+      "token": "chord-E-m1-maj13",
+      "phrase": "イーフラットメジャーサーティーンス",
+      "file": "chord-E-m1-maj13.mp3",
+      "bytes": 16243,
+      "gain": 1.2439975121496012,
+      "sha256": "4ba3bc9726fa85a5214eb6d7b9caeaa84f19ebbcd09b0cc1be321a102f686802"
+    },
+    {
+      "token": "chord-E-p0-maj13",
+      "phrase": "イーメジャーサーティーンス",
+      "file": "chord-E-p0-maj13.mp3",
+      "bytes": 12690,
+      "gain": 1.3638160440929787,
+      "sha256": "01cbdb50ce1d5a9f1843e96a929d323eec8fa0a06dafbcfb4979d693e4096de4"
+    },
+    {
+      "token": "chord-F-p0-maj13",
+      "phrase": "エフメジャーサーティーンス",
+      "file": "chord-F-p0-maj13.mp3",
+      "bytes": 13108,
+      "gain": 1.151097350722514,
+      "sha256": "11a6aebffda8f495d7bde1b461c38cc3c9a8bef359d3fb7a52e33dfa8f89f837"
+    },
+    {
+      "token": "chord-F-p1-maj13",
+      "phrase": "エフシャープメジャーサーティーンス",
+      "file": "chord-F-p1-maj13.mp3",
+      "bytes": 15407,
+      "gain": 1.3190704986971815,
+      "sha256": "7ff52bcc86228907c51c4933a35d2e1cc04ca3b955dcc70a106b83b3a74ba60d"
+    },
+    {
+      "token": "chord-G-p0-maj13",
+      "phrase": "ジーメジャーサーティーンス",
+      "file": "chord-G-p0-maj13.mp3",
+      "bytes": 13108,
+      "gain": 1.2074208554015797,
+      "sha256": "1e995075c2d4c3a5c3bceef305d5c9689f0ff08fae3053f92c6f24b0cf887e32"
+    },
+    {
+      "token": "chord-A-m1-maj13",
+      "phrase": "エーフラットメジャーサーティーンス",
+      "file": "chord-A-m1-maj13.mp3",
+      "bytes": 16243,
+      "gain": 1.1756741662056334,
+      "sha256": "686ab059f38749c959637b38df217871c6677b6b4a463f364eb85e1efcf36133"
+    },
+    {
+      "token": "chord-A-p0-maj13",
+      "phrase": "エーメジャーサーティーンス",
+      "file": "chord-A-p0-maj13.mp3",
+      "bytes": 12690,
+      "gain": 1.2666995001614025,
+      "sha256": "56f73fe7f638a42e97b0978763a5091668925d8a3165cbf6bcd8a2950468f5c1"
+    },
+    {
+      "token": "chord-B-m1-maj13",
+      "phrase": "ビーフラットメジャーサーティーンス",
+      "file": "chord-B-m1-maj13.mp3",
+      "bytes": 16243,
+      "gain": 1.2499638543185327,
+      "sha256": "5b5e39a4e579b25fae6f9233d8e8828c0a281b45c6d266d568c07d9c2e547063"
+    },
+    {
+      "token": "chord-B-p0-maj13",
+      "phrase": "ビーメジャーサーティーンス",
+      "file": "chord-B-p0-maj13.mp3",
+      "bytes": 12899,
+      "gain": 1.257114872221509,
+      "sha256": "9ee80649341fe677260557ceb76a1de93ae6f0f91db66b54a9a008a2fcacf846"
+    },
+    {
+      "token": "quality-7(♭9,♯5)",
+      "phrase": "セブンス、フラットナイン、シャープファイブ",
+      "file": "quality-7(♭9,♯5).mp3",
+      "bytes": 23766,
+      "gain": 1.2852160313444077,
+      "sha256": "ffe4702acd0120d336b6bc139d0f9e6c7fa353e3b7110ec4348debb74f9b386c"
+    },
+    {
+      "token": "chord-C-p0-7(♭9,♯5)",
+      "phrase": "シーセブンス、フラットナイン、シャープファイブ",
+      "file": "chord-C-p0-7(♭9,♯5).mp3",
+      "bytes": 25647,
+      "gain": 1.2969373642334248,
+      "sha256": "cd2aa8c0a13b4c2622127b7dfb5b018b7d5b47ae9a9ad43982c9a8dace920dd2"
+    },
+    {
+      "token": "chord-D-m1-7(♭9,♯5)",
+      "phrase": "ディーフラットセブンス、フラットナイン、シャープファイブ",
+      "file": "chord-D-m1-7(♭9,♯5).mp3",
+      "bytes": 28155,
+      "gain": 1.3396711669665287,
+      "sha256": "3b90d74e04f98e709c90074ae0a410740f7369012c17a9481f82e5cc9d5546c9"
+    },
+    {
+      "token": "chord-D-p0-7(♭9,♯5)",
+      "phrase": "ディーセブンス、フラットナイン、シャープファイブ",
+      "file": "chord-D-p0-7(♭9,♯5).mp3",
+      "bytes": 25020,
+      "gain": 1.329486849984995,
+      "sha256": "630f38815431241ae39d20a96ca3b29e58397abc0099394f3386ea3737821e2c"
+    },
+    {
+      "token": "chord-E-m1-7(♭9,♯5)",
+      "phrase": "イーフラットセブンス、フラットナイン、シャープファイブ",
+      "file": "chord-E-m1-7(♭9,♯5).mp3",
+      "bytes": 28155,
+      "gain": 1.3549438157726759,
+      "sha256": "d384704691d4c8a42f2b526dfc44a10a441699b296c528c940931c89f65c0e91"
+    },
+    {
+      "token": "chord-E-p0-7(♭9,♯5)",
+      "phrase": "イーセブンス、フラットナイン、シャープファイブ",
+      "file": "chord-E-p0-7(♭9,♯5).mp3",
+      "bytes": 25020,
+      "gain": 1.3368555121261463,
+      "sha256": "22e337f1dcaeb888916153b95e4d0703321fcfe53423214bbac4e28dbd349a16"
+    },
+    {
+      "token": "chord-F-p0-7(♭9,♯5)",
+      "phrase": "エフセブンス、フラットナイン、シャープファイブ",
+      "file": "chord-F-p0-7(♭9,♯5).mp3",
+      "bytes": 24602,
+      "gain": 1.2914194911045396,
+      "sha256": "0c0e2d3c5925cc17f7f44017968c2ff04dbb6332e224ccb4bee4b804548aaf2f"
+    },
+    {
+      "token": "chord-F-p1-7(♭9,♯5)",
+      "phrase": "エフシャープセブンス、フラットナイン、シャープファイブ",
+      "file": "chord-F-p1-7(♭9,♯5).mp3",
+      "bytes": 27319,
+      "gain": 1.2982870092893575,
+      "sha256": "1add943ed7f5d86908ee9a61ed5b323b856150b8de4e122db6b7b284eb40da93"
+    },
+    {
+      "token": "chord-G-p0-7(♭9,♯5)",
+      "phrase": "ジーセブンス、フラットナイン、シャープファイブ",
+      "file": "chord-G-p0-7(♭9,♯5).mp3",
+      "bytes": 25020,
+      "gain": 1.3724215156694808,
+      "sha256": "a3508b02a876fde8c20bda9282c210ddcb338c0dc0d27b7ea447a92e1214f837"
+    },
+    {
+      "token": "chord-A-m1-7(♭9,♯5)",
+      "phrase": "エーフラットセブンス、フラットナイン、シャープファイブ",
+      "file": "chord-A-m1-7(♭9,♯5).mp3",
+      "bytes": 27946,
+      "gain": 1.2926150922244892,
+      "sha256": "8fe3838f2866a5bced26c3cc4732873f0747fd4c7c8a34477330bc1c66422e9a"
+    },
+    {
+      "token": "chord-A-p0-7(♭9,♯5)",
+      "phrase": "エーセブンス、フラットナイン、シャープファイブ",
+      "file": "chord-A-p0-7(♭9,♯5).mp3",
+      "bytes": 24811,
+      "gain": 1.2584469273196175,
+      "sha256": "d8ad59f29a368cfae30af83ac4c7f2890f05cc3e8300c5ba2296bdbd8041b31b"
+    },
+    {
+      "token": "chord-B-m1-7(♭9,♯5)",
+      "phrase": "ビーフラットセブンス、フラットナイン、シャープファイブ",
+      "file": "chord-B-m1-7(♭9,♯5).mp3",
+      "bytes": 28155,
+      "gain": 1.3078431406627686,
+      "sha256": "a39cbc5150d1dd8a535f6191337d961c5ef458a78b3421e26e066618456ab206"
+    },
+    {
+      "token": "chord-B-p0-7(♭9,♯5)",
+      "phrase": "ビーセブンス、フラットナイン、シャープファイブ",
+      "file": "chord-B-p0-7(♭9,♯5).mp3",
+      "bytes": 25020,
+      "gain": 1.3182610182041727,
+      "sha256": "000429a90096747c2bea8546ace92e8a7f8ff54c78b14e39d1a53e885e3acf6a"
+    },
+    {
+      "token": "ear-lower",
+      "phrase": "主音より下の",
+      "file": "ear-lower.mp3",
+      "bytes": 10392,
+      "gain": 1.3373096609180797,
+      "sha256": "d59b92321f9b8b52cda7eb9c6b460d706b4e23b7d095932d24f6f3f9ffaad888"
+    },
+    {
+      "token": "ear-upper",
+      "phrase": "主音より上の",
+      "file": "ear-upper.mp3",
+      "bytes": 10183,
+      "gain": 1.138744555859365,
+      "sha256": "70c0c4e6d88a8edd2dfa7a2507de69cfa0e0c172160292e6c16cf92ad012f469"
+    },
+    {
+      "token": "ear-same",
+      "phrase": "主音と同じ高さの",
+      "file": "ear-same.mp3",
+      "bytes": 13108,
+      "gain": 1.2339523004644726,
+      "sha256": "4a843c951612aa4058152cfccc56ef45ba52f55119255529c8eb8ee149de55c7"
     }
   ]
 }
